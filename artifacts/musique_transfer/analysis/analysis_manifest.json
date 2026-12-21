@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "state": "completed",
+  "analysis_status": "completed",
+  "started_at_utc": "2026-09-25T09:43:22.270008+00:00",
+  "elapsed_seconds": 3.117,
+  "analysis_commit": "c0abd81a12321e32debce172bd92bb50c8e21037",
+  "environment": {
+    "python": "3.11.13 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:03:15) [MSC v.1929 64 bit (AMD64)]",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3"
+  },
+  "bootstrap": {
+    "replicates": 10000,
+    "confirmatory_seed": 20260923,
+    "exploratory_seed": 20260924
+  },
+  "min_eval_questions": 1800,
+  "inputs": {
+    "run_dir": "C:\\repositorio\\fuzzy-context-harness\\artifacts\\musique_transfer",
+    "item12_summary": "C:\\repositorio\\fuzzy-context-harness\\artifacts\\reranker\\analysis\\summary.json"
+  },
+  "run_input_sha256": {
+    "manifest.json": "e1b1482aea0af2ae04ebfebf39a408cc9d9afee421928d6f8fb29265de4562ba",
+    "curve.csv": "bd17090dc2694abae667d2bcebb4ba0b3c21232b81f149015ecb240f8f977fc8",
+    "activation_census.json": "81aa9ac83da3765b7c232cd513d515f4b817a2ff14f4a074a48df15f01d6ef43",
+    "question_hops.csv": "9d6528e66c3b8d1fc16c37f966673ac0b4983ea0a41ccb76e3c1a94fde431753"
+  },
+  "item12_summary_sha256": "84e54f2ebb37d51679d29c5790e74023cfa7286a6750cefac7002aaf2aaf875a",
+  "text_hash_method": "sha256_crlf_to_lf",
+  "normative_document_sha256": {
+    "docs/preregistro/item13_transferencia_musique.md": "cc3d5fa7b9447487a5b59ec823099873d864235da264a5d291d09e99b4eb3f2b",
+    "docs/reviews/stats_item13_plano_pre_run_2026-09-23.md": "791f95273aa260f2fb3815d7144d64903f1a7b96f74fb901f73fcc73c9f37fa4"
+  },
+  "code_sha256": {
+    "scripts/analyze_item13_transfer.py": "591b308f1740a0d7240b058bbbf0608fdd1ddeb7a77f7d13482a04d02615d32f",
+    "src/fuzzy_context/experiments/transfer_contract.py": "8768f5b4ea2e88981b23206eb948aff7f2da8c9693e1fe14da645298684a756b",
+    "src/fuzzy_context/experiments/transfer_validation.py": "98b41d23ce86d3e133611da78b277e860a47ce4556f6354216a2132ab01c24a2",
+    "src/fuzzy_context/experiments/transfer_exploratory.py": "7a4f3c0c8d09616c59f02245c3b8a4ffbf0ddaee13d6fcc9945e2fad64301373",
+    "src/fuzzy_context/experiments/transfer_analysis.py": "ae8423f040a392e4ff604ca0afffc86d4b1580e4ec3f03dfb7f273a25a861d3d",
+    "src/fuzzy_context/experiments/reranker_analysis.py": "860c90e97e3c4f7646da42f924217f70c9fece7b08ef9aec17355f9ebd9dc7a1",
+    "src/fuzzy_context/experiments/publication.py": "64b2070c67a9d9764e92d56284aa7794ccb380fe60edac3627273feb0ffbac39"
+  },
+  "run_commit": "c0abd81a12321e32debce172bd92bb50c8e21037",
+  "metric": "gold-paragraph recall; not task accuracy"
+}

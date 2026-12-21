@@ -1,0 +1,6114 @@
+{
+  "n_cells": 268,
+  "cells": [
+    {
+      "cell_id": "B:randomized_00[:1]:n01:position+",
+      "series": "B",
+      "n_features": 1,
+      "explicit_polarity": {
+        "position": 1
+      },
+      "name": "randomized_00[:1]",
+      "features": [
+        "position"
+      ],
+      "size": 1,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:1]:n01:position-",
+      "series": "B",
+      "n_features": 1,
+      "explicit_polarity": {
+        "position": -1
+      },
+      "name": "randomized_00[:1]",
+      "features": [
+        "position"
+      ],
+      "size": 1,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:2]:n02:connectivity+position+",
+      "series": "B",
+      "n_features": 2,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_00[:2]",
+      "features": [
+        "position",
+        "connectivity"
+      ],
+      "size": 2,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:2]:n02:connectivity+position-",
+      "series": "B",
+      "n_features": 2,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_00[:2]",
+      "features": [
+        "position",
+        "connectivity"
+      ],
+      "size": 2,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:2]:n02:connectivity-position+",
+      "series": "B",
+      "n_features": 2,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_00[:2]",
+      "features": [
+        "position",
+        "connectivity"
+      ],
+      "size": 2,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:2]:n02:connectivity-position-",
+      "series": "B",
+      "n_features": 2,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_00[:2]",
+      "features": [
+        "position",
+        "connectivity"
+      ],
+      "size": 2,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:3]:n03:connectivity+position+",
+      "series": "B",
+      "n_features": 3,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_00[:3]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability"
+      ],
+      "size": 3,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:3]:n03:connectivity+position-",
+      "series": "B",
+      "n_features": 3,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_00[:3]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability"
+      ],
+      "size": 3,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:3]:n03:connectivity-position+",
+      "series": "B",
+      "n_features": 3,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_00[:3]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability"
+      ],
+      "size": 3,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:3]:n03:connectivity-position-",
+      "series": "B",
+      "n_features": 3,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_00[:3]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability"
+      ],
+      "size": 3,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:4]:n04:connectivity+position+",
+      "series": "B",
+      "n_features": 4,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_00[:4]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy"
+      ],
+      "size": 4,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:4]:n04:connectivity+position-",
+      "series": "B",
+      "n_features": 4,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_00[:4]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy"
+      ],
+      "size": 4,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:4]:n04:connectivity-position+",
+      "series": "B",
+      "n_features": 4,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_00[:4]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy"
+      ],
+      "size": 4,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:4]:n04:connectivity-position-",
+      "series": "B",
+      "n_features": 4,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_00[:4]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy"
+      ],
+      "size": 4,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:5]:n05:connectivity+position+",
+      "series": "B",
+      "n_features": 5,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_00[:5]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy",
+        "question_coverage"
+      ],
+      "size": 5,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:5]:n05:connectivity+position-",
+      "series": "B",
+      "n_features": 5,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_00[:5]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy",
+        "question_coverage"
+      ],
+      "size": 5,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:5]:n05:connectivity-position+",
+      "series": "B",
+      "n_features": 5,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_00[:5]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy",
+        "question_coverage"
+      ],
+      "size": 5,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:5]:n05:connectivity-position-",
+      "series": "B",
+      "n_features": 5,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_00[:5]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy",
+        "question_coverage"
+      ],
+      "size": 5,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:6]:n06:connectivity+position+",
+      "series": "B",
+      "n_features": 6,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_00[:6]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy",
+        "question_coverage",
+        "relevance"
+      ],
+      "size": 6,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:6]:n06:connectivity+position-",
+      "series": "B",
+      "n_features": 6,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_00[:6]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy",
+        "question_coverage",
+        "relevance"
+      ],
+      "size": 6,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:6]:n06:connectivity-position+",
+      "series": "B",
+      "n_features": 6,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_00[:6]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy",
+        "question_coverage",
+        "relevance"
+      ],
+      "size": 6,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:6]:n06:connectivity-position-",
+      "series": "B",
+      "n_features": 6,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_00[:6]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy",
+        "question_coverage",
+        "relevance"
+      ],
+      "size": 6,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:7]:n07:connectivity+position+",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_00[:7]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy",
+        "question_coverage",
+        "relevance",
+        "recency"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:7]:n07:connectivity+position-",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_00[:7]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy",
+        "question_coverage",
+        "relevance",
+        "recency"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:7]:n07:connectivity-position+",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_00[:7]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy",
+        "question_coverage",
+        "relevance",
+        "recency"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:7]:n07:connectivity-position-",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_00[:7]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy",
+        "question_coverage",
+        "relevance",
+        "recency"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:8]:n08:connectivity+position+",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_00[:8]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy",
+        "question_coverage",
+        "relevance",
+        "recency",
+        "answer_type_match"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:8]:n08:connectivity+position-",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_00[:8]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy",
+        "question_coverage",
+        "relevance",
+        "recency",
+        "answer_type_match"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:8]:n08:connectivity-position+",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_00[:8]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy",
+        "question_coverage",
+        "relevance",
+        "recency",
+        "answer_type_match"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:8]:n08:connectivity-position-",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_00[:8]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy",
+        "question_coverage",
+        "relevance",
+        "recency",
+        "answer_type_match"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:9]:n09:connectivity+position+",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_00[:9]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy",
+        "question_coverage",
+        "relevance",
+        "recency",
+        "answer_type_match",
+        "token_cost"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:9]:n09:connectivity+position-",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_00[:9]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy",
+        "question_coverage",
+        "relevance",
+        "recency",
+        "answer_type_match",
+        "token_cost"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:9]:n09:connectivity-position+",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_00[:9]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy",
+        "question_coverage",
+        "relevance",
+        "recency",
+        "answer_type_match",
+        "token_cost"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:9]:n09:connectivity-position-",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_00[:9]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy",
+        "question_coverage",
+        "relevance",
+        "recency",
+        "answer_type_match",
+        "token_cost"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:10]:n10:connectivity+position+",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_00[:10]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy",
+        "question_coverage",
+        "relevance",
+        "recency",
+        "answer_type_match",
+        "token_cost",
+        "dense_score"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:10]:n10:connectivity+position-",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_00[:10]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy",
+        "question_coverage",
+        "relevance",
+        "recency",
+        "answer_type_match",
+        "token_cost",
+        "dense_score"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:10]:n10:connectivity-position+",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_00[:10]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy",
+        "question_coverage",
+        "relevance",
+        "recency",
+        "answer_type_match",
+        "token_cost",
+        "dense_score"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_00[:10]:n10:connectivity-position-",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_00[:10]",
+      "features": [
+        "position",
+        "connectivity",
+        "reliability",
+        "redundancy",
+        "question_coverage",
+        "relevance",
+        "recency",
+        "answer_type_match",
+        "token_cost",
+        "dense_score"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 0 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_01[:1]:n01",
+      "series": "B",
+      "n_features": 1,
+      "explicit_polarity": {},
+      "name": "randomized_01[:1]",
+      "features": [
+        "recency"
+      ],
+      "size": 1,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 1 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_01[:2]:n02:connectivity+",
+      "series": "B",
+      "n_features": 2,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_01[:2]",
+      "features": [
+        "recency",
+        "connectivity"
+      ],
+      "size": 2,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 1 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_01[:2]:n02:connectivity-",
+      "series": "B",
+      "n_features": 2,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_01[:2]",
+      "features": [
+        "recency",
+        "connectivity"
+      ],
+      "size": 2,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 1 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_01[:3]:n03:connectivity+",
+      "series": "B",
+      "n_features": 3,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_01[:3]",
+      "features": [
+        "recency",
+        "connectivity",
+        "answer_type_match"
+      ],
+      "size": 3,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 1 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_01[:3]:n03:connectivity-",
+      "series": "B",
+      "n_features": 3,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_01[:3]",
+      "features": [
+        "recency",
+        "connectivity",
+        "answer_type_match"
+      ],
+      "size": 3,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 1 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_01[:4]:n04:connectivity+",
+      "series": "B",
+      "n_features": 4,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_01[:4]",
+      "features": [
+        "recency",
+        "connectivity",
+        "answer_type_match",
+        "token_cost"
+      ],
+      "size": 4,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 1 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_01[:4]:n04:connectivity-",
+      "series": "B",
+      "n_features": 4,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_01[:4]",
+      "features": [
+        "recency",
+        "connectivity",
+        "answer_type_match",
+        "token_cost"
+      ],
+      "size": 4,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 1 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_01[:5]:n05:connectivity+",
+      "series": "B",
+      "n_features": 5,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_01[:5]",
+      "features": [
+        "recency",
+        "connectivity",
+        "answer_type_match",
+        "token_cost",
+        "reliability"
+      ],
+      "size": 5,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 1 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_01[:5]:n05:connectivity-",
+      "series": "B",
+      "n_features": 5,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_01[:5]",
+      "features": [
+        "recency",
+        "connectivity",
+        "answer_type_match",
+        "token_cost",
+        "reliability"
+      ],
+      "size": 5,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 1 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_01[:6]:n06:connectivity+",
+      "series": "B",
+      "n_features": 6,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_01[:6]",
+      "features": [
+        "recency",
+        "connectivity",
+        "answer_type_match",
+        "token_cost",
+        "reliability",
+        "relevance"
+      ],
+      "size": 6,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 1 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_01[:6]:n06:connectivity-",
+      "series": "B",
+      "n_features": 6,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_01[:6]",
+      "features": [
+        "recency",
+        "connectivity",
+        "answer_type_match",
+        "token_cost",
+        "reliability",
+        "relevance"
+      ],
+      "size": 6,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 1 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_01[:7]:n07:connectivity+",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_01[:7]",
+      "features": [
+        "recency",
+        "connectivity",
+        "answer_type_match",
+        "token_cost",
+        "reliability",
+        "relevance",
+        "dense_score"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 1 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_01[:7]:n07:connectivity-",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_01[:7]",
+      "features": [
+        "recency",
+        "connectivity",
+        "answer_type_match",
+        "token_cost",
+        "reliability",
+        "relevance",
+        "dense_score"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 1 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_01[:8]:n08:connectivity+",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_01[:8]",
+      "features": [
+        "recency",
+        "connectivity",
+        "answer_type_match",
+        "token_cost",
+        "reliability",
+        "relevance",
+        "dense_score",
+        "redundancy"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 1 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_01[:8]:n08:connectivity-",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_01[:8]",
+      "features": [
+        "recency",
+        "connectivity",
+        "answer_type_match",
+        "token_cost",
+        "reliability",
+        "relevance",
+        "dense_score",
+        "redundancy"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 1 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_01[:9]:n09:connectivity+position+",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_01[:9]",
+      "features": [
+        "recency",
+        "connectivity",
+        "answer_type_match",
+        "token_cost",
+        "reliability",
+        "relevance",
+        "dense_score",
+        "redundancy",
+        "position"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 1 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_01[:9]:n09:connectivity+position-",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_01[:9]",
+      "features": [
+        "recency",
+        "connectivity",
+        "answer_type_match",
+        "token_cost",
+        "reliability",
+        "relevance",
+        "dense_score",
+        "redundancy",
+        "position"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 1 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_01[:9]:n09:connectivity-position+",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_01[:9]",
+      "features": [
+        "recency",
+        "connectivity",
+        "answer_type_match",
+        "token_cost",
+        "reliability",
+        "relevance",
+        "dense_score",
+        "redundancy",
+        "position"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 1 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_01[:9]:n09:connectivity-position-",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_01[:9]",
+      "features": [
+        "recency",
+        "connectivity",
+        "answer_type_match",
+        "token_cost",
+        "reliability",
+        "relevance",
+        "dense_score",
+        "redundancy",
+        "position"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 1 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_01[:10]:n10:connectivity+position+",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_01[:10]",
+      "features": [
+        "recency",
+        "connectivity",
+        "answer_type_match",
+        "token_cost",
+        "reliability",
+        "relevance",
+        "dense_score",
+        "redundancy",
+        "position",
+        "question_coverage"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 1 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_01[:10]:n10:connectivity+position-",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_01[:10]",
+      "features": [
+        "recency",
+        "connectivity",
+        "answer_type_match",
+        "token_cost",
+        "reliability",
+        "relevance",
+        "dense_score",
+        "redundancy",
+        "position",
+        "question_coverage"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 1 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_01[:10]:n10:connectivity-position+",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_01[:10]",
+      "features": [
+        "recency",
+        "connectivity",
+        "answer_type_match",
+        "token_cost",
+        "reliability",
+        "relevance",
+        "dense_score",
+        "redundancy",
+        "position",
+        "question_coverage"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 1 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_01[:10]:n10:connectivity-position-",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_01[:10]",
+      "features": [
+        "recency",
+        "connectivity",
+        "answer_type_match",
+        "token_cost",
+        "reliability",
+        "relevance",
+        "dense_score",
+        "redundancy",
+        "position",
+        "question_coverage"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 1 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_02[:1]:n01",
+      "series": "B",
+      "n_features": 1,
+      "explicit_polarity": {},
+      "name": "randomized_02[:1]",
+      "features": [
+        "answer_type_match"
+      ],
+      "size": 1,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 2 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_02[:2]:n02:position+",
+      "series": "B",
+      "n_features": 2,
+      "explicit_polarity": {
+        "position": 1
+      },
+      "name": "randomized_02[:2]",
+      "features": [
+        "answer_type_match",
+        "position"
+      ],
+      "size": 2,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 2 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_02[:2]:n02:position-",
+      "series": "B",
+      "n_features": 2,
+      "explicit_polarity": {
+        "position": -1
+      },
+      "name": "randomized_02[:2]",
+      "features": [
+        "answer_type_match",
+        "position"
+      ],
+      "size": 2,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 2 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_02[:3]:n03:position+",
+      "series": "B",
+      "n_features": 3,
+      "explicit_polarity": {
+        "position": 1
+      },
+      "name": "randomized_02[:3]",
+      "features": [
+        "answer_type_match",
+        "position",
+        "reliability"
+      ],
+      "size": 3,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 2 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_02[:3]:n03:position-",
+      "series": "B",
+      "n_features": 3,
+      "explicit_polarity": {
+        "position": -1
+      },
+      "name": "randomized_02[:3]",
+      "features": [
+        "answer_type_match",
+        "position",
+        "reliability"
+      ],
+      "size": 3,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 2 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_02[:4]:n04:position+",
+      "series": "B",
+      "n_features": 4,
+      "explicit_polarity": {
+        "position": 1
+      },
+      "name": "randomized_02[:4]",
+      "features": [
+        "answer_type_match",
+        "position",
+        "reliability",
+        "redundancy"
+      ],
+      "size": 4,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 2 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_02[:4]:n04:position-",
+      "series": "B",
+      "n_features": 4,
+      "explicit_polarity": {
+        "position": -1
+      },
+      "name": "randomized_02[:4]",
+      "features": [
+        "answer_type_match",
+        "position",
+        "reliability",
+        "redundancy"
+      ],
+      "size": 4,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 2 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_02[:5]:n05:position+",
+      "series": "B",
+      "n_features": 5,
+      "explicit_polarity": {
+        "position": 1
+      },
+      "name": "randomized_02[:5]",
+      "features": [
+        "answer_type_match",
+        "position",
+        "reliability",
+        "redundancy",
+        "recency"
+      ],
+      "size": 5,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 2 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_02[:5]:n05:position-",
+      "series": "B",
+      "n_features": 5,
+      "explicit_polarity": {
+        "position": -1
+      },
+      "name": "randomized_02[:5]",
+      "features": [
+        "answer_type_match",
+        "position",
+        "reliability",
+        "redundancy",
+        "recency"
+      ],
+      "size": 5,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 2 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_02[:6]:n06:position+",
+      "series": "B",
+      "n_features": 6,
+      "explicit_polarity": {
+        "position": 1
+      },
+      "name": "randomized_02[:6]",
+      "features": [
+        "answer_type_match",
+        "position",
+        "reliability",
+        "redundancy",
+        "recency",
+        "dense_score"
+      ],
+      "size": 6,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 2 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_02[:6]:n06:position-",
+      "series": "B",
+      "n_features": 6,
+      "explicit_polarity": {
+        "position": -1
+      },
+      "name": "randomized_02[:6]",
+      "features": [
+        "answer_type_match",
+        "position",
+        "reliability",
+        "redundancy",
+        "recency",
+        "dense_score"
+      ],
+      "size": 6,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 2 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_02[:7]:n07:position+",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "position": 1
+      },
+      "name": "randomized_02[:7]",
+      "features": [
+        "answer_type_match",
+        "position",
+        "reliability",
+        "redundancy",
+        "recency",
+        "dense_score",
+        "relevance"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 2 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_02[:7]:n07:position-",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "position": -1
+      },
+      "name": "randomized_02[:7]",
+      "features": [
+        "answer_type_match",
+        "position",
+        "reliability",
+        "redundancy",
+        "recency",
+        "dense_score",
+        "relevance"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 2 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_02[:8]:n08:position+",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "position": 1
+      },
+      "name": "randomized_02[:8]",
+      "features": [
+        "answer_type_match",
+        "position",
+        "reliability",
+        "redundancy",
+        "recency",
+        "dense_score",
+        "relevance",
+        "question_coverage"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 2 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_02[:8]:n08:position-",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "position": -1
+      },
+      "name": "randomized_02[:8]",
+      "features": [
+        "answer_type_match",
+        "position",
+        "reliability",
+        "redundancy",
+        "recency",
+        "dense_score",
+        "relevance",
+        "question_coverage"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 2 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_02[:9]:n09:position+",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "position": 1
+      },
+      "name": "randomized_02[:9]",
+      "features": [
+        "answer_type_match",
+        "position",
+        "reliability",
+        "redundancy",
+        "recency",
+        "dense_score",
+        "relevance",
+        "question_coverage",
+        "token_cost"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 2 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_02[:9]:n09:position-",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "position": -1
+      },
+      "name": "randomized_02[:9]",
+      "features": [
+        "answer_type_match",
+        "position",
+        "reliability",
+        "redundancy",
+        "recency",
+        "dense_score",
+        "relevance",
+        "question_coverage",
+        "token_cost"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 2 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_02[:10]:n10:connectivity+position+",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_02[:10]",
+      "features": [
+        "answer_type_match",
+        "position",
+        "reliability",
+        "redundancy",
+        "recency",
+        "dense_score",
+        "relevance",
+        "question_coverage",
+        "token_cost",
+        "connectivity"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 2 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_02[:10]:n10:connectivity+position-",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_02[:10]",
+      "features": [
+        "answer_type_match",
+        "position",
+        "reliability",
+        "redundancy",
+        "recency",
+        "dense_score",
+        "relevance",
+        "question_coverage",
+        "token_cost",
+        "connectivity"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 2 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_02[:10]:n10:connectivity-position+",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_02[:10]",
+      "features": [
+        "answer_type_match",
+        "position",
+        "reliability",
+        "redundancy",
+        "recency",
+        "dense_score",
+        "relevance",
+        "question_coverage",
+        "token_cost",
+        "connectivity"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 2 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_02[:10]:n10:connectivity-position-",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_02[:10]",
+      "features": [
+        "answer_type_match",
+        "position",
+        "reliability",
+        "redundancy",
+        "recency",
+        "dense_score",
+        "relevance",
+        "question_coverage",
+        "token_cost",
+        "connectivity"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 2 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:1]:n01",
+      "series": "B",
+      "n_features": 1,
+      "explicit_polarity": {},
+      "name": "randomized_03[:1]",
+      "features": [
+        "recency"
+      ],
+      "size": 1,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:2]:n02:position+",
+      "series": "B",
+      "n_features": 2,
+      "explicit_polarity": {
+        "position": 1
+      },
+      "name": "randomized_03[:2]",
+      "features": [
+        "recency",
+        "position"
+      ],
+      "size": 2,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:2]:n02:position-",
+      "series": "B",
+      "n_features": 2,
+      "explicit_polarity": {
+        "position": -1
+      },
+      "name": "randomized_03[:2]",
+      "features": [
+        "recency",
+        "position"
+      ],
+      "size": 2,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:3]:n03:position+",
+      "series": "B",
+      "n_features": 3,
+      "explicit_polarity": {
+        "position": 1
+      },
+      "name": "randomized_03[:3]",
+      "features": [
+        "recency",
+        "position",
+        "answer_type_match"
+      ],
+      "size": 3,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:3]:n03:position-",
+      "series": "B",
+      "n_features": 3,
+      "explicit_polarity": {
+        "position": -1
+      },
+      "name": "randomized_03[:3]",
+      "features": [
+        "recency",
+        "position",
+        "answer_type_match"
+      ],
+      "size": 3,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:4]:n04:position+",
+      "series": "B",
+      "n_features": 4,
+      "explicit_polarity": {
+        "position": 1
+      },
+      "name": "randomized_03[:4]",
+      "features": [
+        "recency",
+        "position",
+        "answer_type_match",
+        "relevance"
+      ],
+      "size": 4,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:4]:n04:position-",
+      "series": "B",
+      "n_features": 4,
+      "explicit_polarity": {
+        "position": -1
+      },
+      "name": "randomized_03[:4]",
+      "features": [
+        "recency",
+        "position",
+        "answer_type_match",
+        "relevance"
+      ],
+      "size": 4,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:5]:n05:position+",
+      "series": "B",
+      "n_features": 5,
+      "explicit_polarity": {
+        "position": 1
+      },
+      "name": "randomized_03[:5]",
+      "features": [
+        "recency",
+        "position",
+        "answer_type_match",
+        "relevance",
+        "dense_score"
+      ],
+      "size": 5,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:5]:n05:position-",
+      "series": "B",
+      "n_features": 5,
+      "explicit_polarity": {
+        "position": -1
+      },
+      "name": "randomized_03[:5]",
+      "features": [
+        "recency",
+        "position",
+        "answer_type_match",
+        "relevance",
+        "dense_score"
+      ],
+      "size": 5,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:6]:n06:position+",
+      "series": "B",
+      "n_features": 6,
+      "explicit_polarity": {
+        "position": 1
+      },
+      "name": "randomized_03[:6]",
+      "features": [
+        "recency",
+        "position",
+        "answer_type_match",
+        "relevance",
+        "dense_score",
+        "reliability"
+      ],
+      "size": 6,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:6]:n06:position-",
+      "series": "B",
+      "n_features": 6,
+      "explicit_polarity": {
+        "position": -1
+      },
+      "name": "randomized_03[:6]",
+      "features": [
+        "recency",
+        "position",
+        "answer_type_match",
+        "relevance",
+        "dense_score",
+        "reliability"
+      ],
+      "size": 6,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:7]:n07:connectivity+position+",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_03[:7]",
+      "features": [
+        "recency",
+        "position",
+        "answer_type_match",
+        "relevance",
+        "dense_score",
+        "reliability",
+        "connectivity"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:7]:n07:connectivity+position-",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_03[:7]",
+      "features": [
+        "recency",
+        "position",
+        "answer_type_match",
+        "relevance",
+        "dense_score",
+        "reliability",
+        "connectivity"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:7]:n07:connectivity-position+",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_03[:7]",
+      "features": [
+        "recency",
+        "position",
+        "answer_type_match",
+        "relevance",
+        "dense_score",
+        "reliability",
+        "connectivity"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:7]:n07:connectivity-position-",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_03[:7]",
+      "features": [
+        "recency",
+        "position",
+        "answer_type_match",
+        "relevance",
+        "dense_score",
+        "reliability",
+        "connectivity"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:8]:n08:connectivity+position+",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_03[:8]",
+      "features": [
+        "recency",
+        "position",
+        "answer_type_match",
+        "relevance",
+        "dense_score",
+        "reliability",
+        "connectivity",
+        "redundancy"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:8]:n08:connectivity+position-",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_03[:8]",
+      "features": [
+        "recency",
+        "position",
+        "answer_type_match",
+        "relevance",
+        "dense_score",
+        "reliability",
+        "connectivity",
+        "redundancy"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:8]:n08:connectivity-position+",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_03[:8]",
+      "features": [
+        "recency",
+        "position",
+        "answer_type_match",
+        "relevance",
+        "dense_score",
+        "reliability",
+        "connectivity",
+        "redundancy"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:8]:n08:connectivity-position-",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_03[:8]",
+      "features": [
+        "recency",
+        "position",
+        "answer_type_match",
+        "relevance",
+        "dense_score",
+        "reliability",
+        "connectivity",
+        "redundancy"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:9]:n09:connectivity+position+",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_03[:9]",
+      "features": [
+        "recency",
+        "position",
+        "answer_type_match",
+        "relevance",
+        "dense_score",
+        "reliability",
+        "connectivity",
+        "redundancy",
+        "token_cost"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:9]:n09:connectivity+position-",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_03[:9]",
+      "features": [
+        "recency",
+        "position",
+        "answer_type_match",
+        "relevance",
+        "dense_score",
+        "reliability",
+        "connectivity",
+        "redundancy",
+        "token_cost"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:9]:n09:connectivity-position+",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_03[:9]",
+      "features": [
+        "recency",
+        "position",
+        "answer_type_match",
+        "relevance",
+        "dense_score",
+        "reliability",
+        "connectivity",
+        "redundancy",
+        "token_cost"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:9]:n09:connectivity-position-",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_03[:9]",
+      "features": [
+        "recency",
+        "position",
+        "answer_type_match",
+        "relevance",
+        "dense_score",
+        "reliability",
+        "connectivity",
+        "redundancy",
+        "token_cost"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:10]:n10:connectivity+position+",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_03[:10]",
+      "features": [
+        "recency",
+        "position",
+        "answer_type_match",
+        "relevance",
+        "dense_score",
+        "reliability",
+        "connectivity",
+        "redundancy",
+        "token_cost",
+        "question_coverage"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:10]:n10:connectivity+position-",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_03[:10]",
+      "features": [
+        "recency",
+        "position",
+        "answer_type_match",
+        "relevance",
+        "dense_score",
+        "reliability",
+        "connectivity",
+        "redundancy",
+        "token_cost",
+        "question_coverage"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:10]:n10:connectivity-position+",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_03[:10]",
+      "features": [
+        "recency",
+        "position",
+        "answer_type_match",
+        "relevance",
+        "dense_score",
+        "reliability",
+        "connectivity",
+        "redundancy",
+        "token_cost",
+        "question_coverage"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_03[:10]:n10:connectivity-position-",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_03[:10]",
+      "features": [
+        "recency",
+        "position",
+        "answer_type_match",
+        "relevance",
+        "dense_score",
+        "reliability",
+        "connectivity",
+        "redundancy",
+        "token_cost",
+        "question_coverage"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 3 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:1]:n01",
+      "series": "B",
+      "n_features": 1,
+      "explicit_polarity": {},
+      "name": "randomized_04[:1]",
+      "features": [
+        "question_coverage"
+      ],
+      "size": 1,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:2]:n02:connectivity+",
+      "series": "B",
+      "n_features": 2,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_04[:2]",
+      "features": [
+        "question_coverage",
+        "connectivity"
+      ],
+      "size": 2,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:2]:n02:connectivity-",
+      "series": "B",
+      "n_features": 2,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_04[:2]",
+      "features": [
+        "question_coverage",
+        "connectivity"
+      ],
+      "size": 2,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:3]:n03:connectivity+",
+      "series": "B",
+      "n_features": 3,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_04[:3]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "token_cost"
+      ],
+      "size": 3,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:3]:n03:connectivity-",
+      "series": "B",
+      "n_features": 3,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_04[:3]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "token_cost"
+      ],
+      "size": 3,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:4]:n04:connectivity+",
+      "series": "B",
+      "n_features": 4,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_04[:4]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "token_cost",
+        "redundancy"
+      ],
+      "size": 4,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:4]:n04:connectivity-",
+      "series": "B",
+      "n_features": 4,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_04[:4]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "token_cost",
+        "redundancy"
+      ],
+      "size": 4,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:5]:n05:connectivity+",
+      "series": "B",
+      "n_features": 5,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_04[:5]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "token_cost",
+        "redundancy",
+        "relevance"
+      ],
+      "size": 5,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:5]:n05:connectivity-",
+      "series": "B",
+      "n_features": 5,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_04[:5]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "token_cost",
+        "redundancy",
+        "relevance"
+      ],
+      "size": 5,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:6]:n06:connectivity+",
+      "series": "B",
+      "n_features": 6,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_04[:6]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "token_cost",
+        "redundancy",
+        "relevance",
+        "recency"
+      ],
+      "size": 6,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:6]:n06:connectivity-",
+      "series": "B",
+      "n_features": 6,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_04[:6]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "token_cost",
+        "redundancy",
+        "relevance",
+        "recency"
+      ],
+      "size": 6,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:7]:n07:connectivity+position+",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_04[:7]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "token_cost",
+        "redundancy",
+        "relevance",
+        "recency",
+        "position"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:7]:n07:connectivity+position-",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_04[:7]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "token_cost",
+        "redundancy",
+        "relevance",
+        "recency",
+        "position"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:7]:n07:connectivity-position+",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_04[:7]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "token_cost",
+        "redundancy",
+        "relevance",
+        "recency",
+        "position"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:7]:n07:connectivity-position-",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_04[:7]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "token_cost",
+        "redundancy",
+        "relevance",
+        "recency",
+        "position"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:8]:n08:connectivity+position+",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_04[:8]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "token_cost",
+        "redundancy",
+        "relevance",
+        "recency",
+        "position",
+        "reliability"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:8]:n08:connectivity+position-",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_04[:8]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "token_cost",
+        "redundancy",
+        "relevance",
+        "recency",
+        "position",
+        "reliability"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:8]:n08:connectivity-position+",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_04[:8]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "token_cost",
+        "redundancy",
+        "relevance",
+        "recency",
+        "position",
+        "reliability"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:8]:n08:connectivity-position-",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_04[:8]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "token_cost",
+        "redundancy",
+        "relevance",
+        "recency",
+        "position",
+        "reliability"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:9]:n09:connectivity+position+",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_04[:9]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "token_cost",
+        "redundancy",
+        "relevance",
+        "recency",
+        "position",
+        "reliability",
+        "answer_type_match"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:9]:n09:connectivity+position-",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_04[:9]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "token_cost",
+        "redundancy",
+        "relevance",
+        "recency",
+        "position",
+        "reliability",
+        "answer_type_match"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:9]:n09:connectivity-position+",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_04[:9]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "token_cost",
+        "redundancy",
+        "relevance",
+        "recency",
+        "position",
+        "reliability",
+        "answer_type_match"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:9]:n09:connectivity-position-",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_04[:9]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "token_cost",
+        "redundancy",
+        "relevance",
+        "recency",
+        "position",
+        "reliability",
+        "answer_type_match"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:10]:n10:connectivity+position+",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_04[:10]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "token_cost",
+        "redundancy",
+        "relevance",
+        "recency",
+        "position",
+        "reliability",
+        "answer_type_match",
+        "dense_score"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:10]:n10:connectivity+position-",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_04[:10]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "token_cost",
+        "redundancy",
+        "relevance",
+        "recency",
+        "position",
+        "reliability",
+        "answer_type_match",
+        "dense_score"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:10]:n10:connectivity-position+",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_04[:10]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "token_cost",
+        "redundancy",
+        "relevance",
+        "recency",
+        "position",
+        "reliability",
+        "answer_type_match",
+        "dense_score"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_04[:10]:n10:connectivity-position-",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_04[:10]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "token_cost",
+        "redundancy",
+        "relevance",
+        "recency",
+        "position",
+        "reliability",
+        "answer_type_match",
+        "dense_score"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 4 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_05[:1]:n01",
+      "series": "B",
+      "n_features": 1,
+      "explicit_polarity": {},
+      "name": "randomized_05[:1]",
+      "features": [
+        "token_cost"
+      ],
+      "size": 1,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 5 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_05[:2]:n02",
+      "series": "B",
+      "n_features": 2,
+      "explicit_polarity": {},
+      "name": "randomized_05[:2]",
+      "features": [
+        "token_cost",
+        "redundancy"
+      ],
+      "size": 2,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 5 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_05[:3]:n03",
+      "series": "B",
+      "n_features": 3,
+      "explicit_polarity": {},
+      "name": "randomized_05[:3]",
+      "features": [
+        "token_cost",
+        "redundancy",
+        "dense_score"
+      ],
+      "size": 3,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 5 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_05[:4]:n04:connectivity+",
+      "series": "B",
+      "n_features": 4,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_05[:4]",
+      "features": [
+        "token_cost",
+        "redundancy",
+        "dense_score",
+        "connectivity"
+      ],
+      "size": 4,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 5 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_05[:4]:n04:connectivity-",
+      "series": "B",
+      "n_features": 4,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_05[:4]",
+      "features": [
+        "token_cost",
+        "redundancy",
+        "dense_score",
+        "connectivity"
+      ],
+      "size": 4,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 5 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_05[:5]:n05:connectivity+",
+      "series": "B",
+      "n_features": 5,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_05[:5]",
+      "features": [
+        "token_cost",
+        "redundancy",
+        "dense_score",
+        "connectivity",
+        "recency"
+      ],
+      "size": 5,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 5 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_05[:5]:n05:connectivity-",
+      "series": "B",
+      "n_features": 5,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_05[:5]",
+      "features": [
+        "token_cost",
+        "redundancy",
+        "dense_score",
+        "connectivity",
+        "recency"
+      ],
+      "size": 5,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 5 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_05[:6]:n06:connectivity+",
+      "series": "B",
+      "n_features": 6,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_05[:6]",
+      "features": [
+        "token_cost",
+        "redundancy",
+        "dense_score",
+        "connectivity",
+        "recency",
+        "reliability"
+      ],
+      "size": 6,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 5 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_05[:6]:n06:connectivity-",
+      "series": "B",
+      "n_features": 6,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_05[:6]",
+      "features": [
+        "token_cost",
+        "redundancy",
+        "dense_score",
+        "connectivity",
+        "recency",
+        "reliability"
+      ],
+      "size": 6,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 5 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_05[:7]:n07:connectivity+",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_05[:7]",
+      "features": [
+        "token_cost",
+        "redundancy",
+        "dense_score",
+        "connectivity",
+        "recency",
+        "reliability",
+        "relevance"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 5 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_05[:7]:n07:connectivity-",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_05[:7]",
+      "features": [
+        "token_cost",
+        "redundancy",
+        "dense_score",
+        "connectivity",
+        "recency",
+        "reliability",
+        "relevance"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 5 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_05[:8]:n08:connectivity+",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_05[:8]",
+      "features": [
+        "token_cost",
+        "redundancy",
+        "dense_score",
+        "connectivity",
+        "recency",
+        "reliability",
+        "relevance",
+        "answer_type_match"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 5 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_05[:8]:n08:connectivity-",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_05[:8]",
+      "features": [
+        "token_cost",
+        "redundancy",
+        "dense_score",
+        "connectivity",
+        "recency",
+        "reliability",
+        "relevance",
+        "answer_type_match"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 5 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_05[:9]:n09:connectivity+",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_05[:9]",
+      "features": [
+        "token_cost",
+        "redundancy",
+        "dense_score",
+        "connectivity",
+        "recency",
+        "reliability",
+        "relevance",
+        "answer_type_match",
+        "question_coverage"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 5 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_05[:9]:n09:connectivity-",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_05[:9]",
+      "features": [
+        "token_cost",
+        "redundancy",
+        "dense_score",
+        "connectivity",
+        "recency",
+        "reliability",
+        "relevance",
+        "answer_type_match",
+        "question_coverage"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 5 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_05[:10]:n10:connectivity+position+",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_05[:10]",
+      "features": [
+        "token_cost",
+        "redundancy",
+        "dense_score",
+        "connectivity",
+        "recency",
+        "reliability",
+        "relevance",
+        "answer_type_match",
+        "question_coverage",
+        "position"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 5 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_05[:10]:n10:connectivity+position-",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_05[:10]",
+      "features": [
+        "token_cost",
+        "redundancy",
+        "dense_score",
+        "connectivity",
+        "recency",
+        "reliability",
+        "relevance",
+        "answer_type_match",
+        "question_coverage",
+        "position"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 5 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_05[:10]:n10:connectivity-position+",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_05[:10]",
+      "features": [
+        "token_cost",
+        "redundancy",
+        "dense_score",
+        "connectivity",
+        "recency",
+        "reliability",
+        "relevance",
+        "answer_type_match",
+        "question_coverage",
+        "position"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 5 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_05[:10]:n10:connectivity-position-",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_05[:10]",
+      "features": [
+        "token_cost",
+        "redundancy",
+        "dense_score",
+        "connectivity",
+        "recency",
+        "reliability",
+        "relevance",
+        "answer_type_match",
+        "question_coverage",
+        "position"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 5 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_06[:1]:n01",
+      "series": "B",
+      "n_features": 1,
+      "explicit_polarity": {},
+      "name": "randomized_06[:1]",
+      "features": [
+        "recency"
+      ],
+      "size": 1,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 6 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_06[:2]:n02",
+      "series": "B",
+      "n_features": 2,
+      "explicit_polarity": {},
+      "name": "randomized_06[:2]",
+      "features": [
+        "recency",
+        "reliability"
+      ],
+      "size": 2,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 6 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_06[:3]:n03:connectivity+",
+      "series": "B",
+      "n_features": 3,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_06[:3]",
+      "features": [
+        "recency",
+        "reliability",
+        "connectivity"
+      ],
+      "size": 3,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 6 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_06[:3]:n03:connectivity-",
+      "series": "B",
+      "n_features": 3,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_06[:3]",
+      "features": [
+        "recency",
+        "reliability",
+        "connectivity"
+      ],
+      "size": 3,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 6 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_06[:4]:n04:connectivity+",
+      "series": "B",
+      "n_features": 4,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_06[:4]",
+      "features": [
+        "recency",
+        "reliability",
+        "connectivity",
+        "dense_score"
+      ],
+      "size": 4,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 6 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_06[:4]:n04:connectivity-",
+      "series": "B",
+      "n_features": 4,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_06[:4]",
+      "features": [
+        "recency",
+        "reliability",
+        "connectivity",
+        "dense_score"
+      ],
+      "size": 4,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 6 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_06[:5]:n05:connectivity+",
+      "series": "B",
+      "n_features": 5,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_06[:5]",
+      "features": [
+        "recency",
+        "reliability",
+        "connectivity",
+        "dense_score",
+        "question_coverage"
+      ],
+      "size": 5,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 6 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_06[:5]:n05:connectivity-",
+      "series": "B",
+      "n_features": 5,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_06[:5]",
+      "features": [
+        "recency",
+        "reliability",
+        "connectivity",
+        "dense_score",
+        "question_coverage"
+      ],
+      "size": 5,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 6 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_06[:6]:n06:connectivity+",
+      "series": "B",
+      "n_features": 6,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_06[:6]",
+      "features": [
+        "recency",
+        "reliability",
+        "connectivity",
+        "dense_score",
+        "question_coverage",
+        "relevance"
+      ],
+      "size": 6,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 6 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_06[:6]:n06:connectivity-",
+      "series": "B",
+      "n_features": 6,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_06[:6]",
+      "features": [
+        "recency",
+        "reliability",
+        "connectivity",
+        "dense_score",
+        "question_coverage",
+        "relevance"
+      ],
+      "size": 6,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 6 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_06[:7]:n07:connectivity+",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_06[:7]",
+      "features": [
+        "recency",
+        "reliability",
+        "connectivity",
+        "dense_score",
+        "question_coverage",
+        "relevance",
+        "token_cost"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 6 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_06[:7]:n07:connectivity-",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_06[:7]",
+      "features": [
+        "recency",
+        "reliability",
+        "connectivity",
+        "dense_score",
+        "question_coverage",
+        "relevance",
+        "token_cost"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 6 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_06[:8]:n08:connectivity+",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_06[:8]",
+      "features": [
+        "recency",
+        "reliability",
+        "connectivity",
+        "dense_score",
+        "question_coverage",
+        "relevance",
+        "token_cost",
+        "answer_type_match"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 6 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_06[:8]:n08:connectivity-",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_06[:8]",
+      "features": [
+        "recency",
+        "reliability",
+        "connectivity",
+        "dense_score",
+        "question_coverage",
+        "relevance",
+        "token_cost",
+        "answer_type_match"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 6 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_06[:9]:n09:connectivity+position+",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_06[:9]",
+      "features": [
+        "recency",
+        "reliability",
+        "connectivity",
+        "dense_score",
+        "question_coverage",
+        "relevance",
+        "token_cost",
+        "answer_type_match",
+        "position"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 6 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_06[:9]:n09:connectivity+position-",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_06[:9]",
+      "features": [
+        "recency",
+        "reliability",
+        "connectivity",
+        "dense_score",
+        "question_coverage",
+        "relevance",
+        "token_cost",
+        "answer_type_match",
+        "position"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 6 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_06[:9]:n09:connectivity-position+",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_06[:9]",
+      "features": [
+        "recency",
+        "reliability",
+        "connectivity",
+        "dense_score",
+        "question_coverage",
+        "relevance",
+        "token_cost",
+        "answer_type_match",
+        "position"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 6 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_06[:9]:n09:connectivity-position-",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_06[:9]",
+      "features": [
+        "recency",
+        "reliability",
+        "connectivity",
+        "dense_score",
+        "question_coverage",
+        "relevance",
+        "token_cost",
+        "answer_type_match",
+        "position"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 6 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_06[:10]:n10:connectivity+position+",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_06[:10]",
+      "features": [
+        "recency",
+        "reliability",
+        "connectivity",
+        "dense_score",
+        "question_coverage",
+        "relevance",
+        "token_cost",
+        "answer_type_match",
+        "position",
+        "redundancy"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 6 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_06[:10]:n10:connectivity+position-",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_06[:10]",
+      "features": [
+        "recency",
+        "reliability",
+        "connectivity",
+        "dense_score",
+        "question_coverage",
+        "relevance",
+        "token_cost",
+        "answer_type_match",
+        "position",
+        "redundancy"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 6 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_06[:10]:n10:connectivity-position+",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_06[:10]",
+      "features": [
+        "recency",
+        "reliability",
+        "connectivity",
+        "dense_score",
+        "question_coverage",
+        "relevance",
+        "token_cost",
+        "answer_type_match",
+        "position",
+        "redundancy"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 6 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_06[:10]:n10:connectivity-position-",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_06[:10]",
+      "features": [
+        "recency",
+        "reliability",
+        "connectivity",
+        "dense_score",
+        "question_coverage",
+        "relevance",
+        "token_cost",
+        "answer_type_match",
+        "position",
+        "redundancy"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 6 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:1]:n01",
+      "series": "B",
+      "n_features": 1,
+      "explicit_polarity": {},
+      "name": "randomized_07[:1]",
+      "features": [
+        "question_coverage"
+      ],
+      "size": 1,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:2]:n02:connectivity+",
+      "series": "B",
+      "n_features": 2,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_07[:2]",
+      "features": [
+        "question_coverage",
+        "connectivity"
+      ],
+      "size": 2,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:2]:n02:connectivity-",
+      "series": "B",
+      "n_features": 2,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_07[:2]",
+      "features": [
+        "question_coverage",
+        "connectivity"
+      ],
+      "size": 2,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:3]:n03:connectivity+position+",
+      "series": "B",
+      "n_features": 3,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_07[:3]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position"
+      ],
+      "size": 3,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:3]:n03:connectivity+position-",
+      "series": "B",
+      "n_features": 3,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_07[:3]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position"
+      ],
+      "size": 3,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:3]:n03:connectivity-position+",
+      "series": "B",
+      "n_features": 3,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_07[:3]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position"
+      ],
+      "size": 3,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:3]:n03:connectivity-position-",
+      "series": "B",
+      "n_features": 3,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_07[:3]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position"
+      ],
+      "size": 3,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:4]:n04:connectivity+position+",
+      "series": "B",
+      "n_features": 4,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_07[:4]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost"
+      ],
+      "size": 4,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:4]:n04:connectivity+position-",
+      "series": "B",
+      "n_features": 4,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_07[:4]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost"
+      ],
+      "size": 4,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:4]:n04:connectivity-position+",
+      "series": "B",
+      "n_features": 4,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_07[:4]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost"
+      ],
+      "size": 4,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:4]:n04:connectivity-position-",
+      "series": "B",
+      "n_features": 4,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_07[:4]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost"
+      ],
+      "size": 4,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:5]:n05:connectivity+position+",
+      "series": "B",
+      "n_features": 5,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_07[:5]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost",
+        "dense_score"
+      ],
+      "size": 5,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:5]:n05:connectivity+position-",
+      "series": "B",
+      "n_features": 5,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_07[:5]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost",
+        "dense_score"
+      ],
+      "size": 5,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:5]:n05:connectivity-position+",
+      "series": "B",
+      "n_features": 5,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_07[:5]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost",
+        "dense_score"
+      ],
+      "size": 5,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:5]:n05:connectivity-position-",
+      "series": "B",
+      "n_features": 5,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_07[:5]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost",
+        "dense_score"
+      ],
+      "size": 5,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:6]:n06:connectivity+position+",
+      "series": "B",
+      "n_features": 6,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_07[:6]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost",
+        "dense_score",
+        "redundancy"
+      ],
+      "size": 6,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:6]:n06:connectivity+position-",
+      "series": "B",
+      "n_features": 6,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_07[:6]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost",
+        "dense_score",
+        "redundancy"
+      ],
+      "size": 6,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:6]:n06:connectivity-position+",
+      "series": "B",
+      "n_features": 6,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_07[:6]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost",
+        "dense_score",
+        "redundancy"
+      ],
+      "size": 6,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:6]:n06:connectivity-position-",
+      "series": "B",
+      "n_features": 6,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_07[:6]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost",
+        "dense_score",
+        "redundancy"
+      ],
+      "size": 6,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:7]:n07:connectivity+position+",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_07[:7]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost",
+        "dense_score",
+        "redundancy",
+        "answer_type_match"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:7]:n07:connectivity+position-",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_07[:7]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost",
+        "dense_score",
+        "redundancy",
+        "answer_type_match"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:7]:n07:connectivity-position+",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_07[:7]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost",
+        "dense_score",
+        "redundancy",
+        "answer_type_match"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:7]:n07:connectivity-position-",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_07[:7]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost",
+        "dense_score",
+        "redundancy",
+        "answer_type_match"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:8]:n08:connectivity+position+",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_07[:8]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost",
+        "dense_score",
+        "redundancy",
+        "answer_type_match",
+        "reliability"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:8]:n08:connectivity+position-",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_07[:8]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost",
+        "dense_score",
+        "redundancy",
+        "answer_type_match",
+        "reliability"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:8]:n08:connectivity-position+",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_07[:8]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost",
+        "dense_score",
+        "redundancy",
+        "answer_type_match",
+        "reliability"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:8]:n08:connectivity-position-",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_07[:8]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost",
+        "dense_score",
+        "redundancy",
+        "answer_type_match",
+        "reliability"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:9]:n09:connectivity+position+",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_07[:9]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost",
+        "dense_score",
+        "redundancy",
+        "answer_type_match",
+        "reliability",
+        "relevance"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:9]:n09:connectivity+position-",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_07[:9]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost",
+        "dense_score",
+        "redundancy",
+        "answer_type_match",
+        "reliability",
+        "relevance"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:9]:n09:connectivity-position+",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_07[:9]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost",
+        "dense_score",
+        "redundancy",
+        "answer_type_match",
+        "reliability",
+        "relevance"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:9]:n09:connectivity-position-",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_07[:9]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost",
+        "dense_score",
+        "redundancy",
+        "answer_type_match",
+        "reliability",
+        "relevance"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:10]:n10:connectivity+position+",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_07[:10]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost",
+        "dense_score",
+        "redundancy",
+        "answer_type_match",
+        "reliability",
+        "relevance",
+        "recency"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:10]:n10:connectivity+position-",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_07[:10]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost",
+        "dense_score",
+        "redundancy",
+        "answer_type_match",
+        "reliability",
+        "relevance",
+        "recency"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:10]:n10:connectivity-position+",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_07[:10]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost",
+        "dense_score",
+        "redundancy",
+        "answer_type_match",
+        "reliability",
+        "relevance",
+        "recency"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_07[:10]:n10:connectivity-position-",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_07[:10]",
+      "features": [
+        "question_coverage",
+        "connectivity",
+        "position",
+        "token_cost",
+        "dense_score",
+        "redundancy",
+        "answer_type_match",
+        "reliability",
+        "relevance",
+        "recency"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 7 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_08[:1]:n01",
+      "series": "B",
+      "n_features": 1,
+      "explicit_polarity": {},
+      "name": "randomized_08[:1]",
+      "features": [
+        "answer_type_match"
+      ],
+      "size": 1,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 8 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_08[:2]:n02",
+      "series": "B",
+      "n_features": 2,
+      "explicit_polarity": {},
+      "name": "randomized_08[:2]",
+      "features": [
+        "answer_type_match",
+        "recency"
+      ],
+      "size": 2,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 8 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_08[:3]:n03",
+      "series": "B",
+      "n_features": 3,
+      "explicit_polarity": {},
+      "name": "randomized_08[:3]",
+      "features": [
+        "answer_type_match",
+        "recency",
+        "question_coverage"
+      ],
+      "size": 3,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 8 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_08[:4]:n04:connectivity+",
+      "series": "B",
+      "n_features": 4,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_08[:4]",
+      "features": [
+        "answer_type_match",
+        "recency",
+        "question_coverage",
+        "connectivity"
+      ],
+      "size": 4,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 8 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_08[:4]:n04:connectivity-",
+      "series": "B",
+      "n_features": 4,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_08[:4]",
+      "features": [
+        "answer_type_match",
+        "recency",
+        "question_coverage",
+        "connectivity"
+      ],
+      "size": 4,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 8 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_08[:5]:n05:connectivity+",
+      "series": "B",
+      "n_features": 5,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_08[:5]",
+      "features": [
+        "answer_type_match",
+        "recency",
+        "question_coverage",
+        "connectivity",
+        "dense_score"
+      ],
+      "size": 5,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 8 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_08[:5]:n05:connectivity-",
+      "series": "B",
+      "n_features": 5,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_08[:5]",
+      "features": [
+        "answer_type_match",
+        "recency",
+        "question_coverage",
+        "connectivity",
+        "dense_score"
+      ],
+      "size": 5,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 8 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_08[:6]:n06:connectivity+",
+      "series": "B",
+      "n_features": 6,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_08[:6]",
+      "features": [
+        "answer_type_match",
+        "recency",
+        "question_coverage",
+        "connectivity",
+        "dense_score",
+        "redundancy"
+      ],
+      "size": 6,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 8 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_08[:6]:n06:connectivity-",
+      "series": "B",
+      "n_features": 6,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_08[:6]",
+      "features": [
+        "answer_type_match",
+        "recency",
+        "question_coverage",
+        "connectivity",
+        "dense_score",
+        "redundancy"
+      ],
+      "size": 6,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 8 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_08[:7]:n07:connectivity+",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_08[:7]",
+      "features": [
+        "answer_type_match",
+        "recency",
+        "question_coverage",
+        "connectivity",
+        "dense_score",
+        "redundancy",
+        "relevance"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 8 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_08[:7]:n07:connectivity-",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_08[:7]",
+      "features": [
+        "answer_type_match",
+        "recency",
+        "question_coverage",
+        "connectivity",
+        "dense_score",
+        "redundancy",
+        "relevance"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 8 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_08[:8]:n08:connectivity+",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_08[:8]",
+      "features": [
+        "answer_type_match",
+        "recency",
+        "question_coverage",
+        "connectivity",
+        "dense_score",
+        "redundancy",
+        "relevance",
+        "reliability"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 8 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_08[:8]:n08:connectivity-",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_08[:8]",
+      "features": [
+        "answer_type_match",
+        "recency",
+        "question_coverage",
+        "connectivity",
+        "dense_score",
+        "redundancy",
+        "relevance",
+        "reliability"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 8 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_08[:9]:n09:connectivity+position+",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_08[:9]",
+      "features": [
+        "answer_type_match",
+        "recency",
+        "question_coverage",
+        "connectivity",
+        "dense_score",
+        "redundancy",
+        "relevance",
+        "reliability",
+        "position"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 8 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_08[:9]:n09:connectivity+position-",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_08[:9]",
+      "features": [
+        "answer_type_match",
+        "recency",
+        "question_coverage",
+        "connectivity",
+        "dense_score",
+        "redundancy",
+        "relevance",
+        "reliability",
+        "position"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 8 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_08[:9]:n09:connectivity-position+",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_08[:9]",
+      "features": [
+        "answer_type_match",
+        "recency",
+        "question_coverage",
+        "connectivity",
+        "dense_score",
+        "redundancy",
+        "relevance",
+        "reliability",
+        "position"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 8 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_08[:9]:n09:connectivity-position-",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_08[:9]",
+      "features": [
+        "answer_type_match",
+        "recency",
+        "question_coverage",
+        "connectivity",
+        "dense_score",
+        "redundancy",
+        "relevance",
+        "reliability",
+        "position"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 8 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_08[:10]:n10:connectivity+position+",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_08[:10]",
+      "features": [
+        "answer_type_match",
+        "recency",
+        "question_coverage",
+        "connectivity",
+        "dense_score",
+        "redundancy",
+        "relevance",
+        "reliability",
+        "position",
+        "token_cost"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 8 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_08[:10]:n10:connectivity+position-",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_08[:10]",
+      "features": [
+        "answer_type_match",
+        "recency",
+        "question_coverage",
+        "connectivity",
+        "dense_score",
+        "redundancy",
+        "relevance",
+        "reliability",
+        "position",
+        "token_cost"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 8 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_08[:10]:n10:connectivity-position+",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_08[:10]",
+      "features": [
+        "answer_type_match",
+        "recency",
+        "question_coverage",
+        "connectivity",
+        "dense_score",
+        "redundancy",
+        "relevance",
+        "reliability",
+        "position",
+        "token_cost"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 8 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_08[:10]:n10:connectivity-position-",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_08[:10]",
+      "features": [
+        "answer_type_match",
+        "recency",
+        "question_coverage",
+        "connectivity",
+        "dense_score",
+        "redundancy",
+        "relevance",
+        "reliability",
+        "position",
+        "token_cost"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 8 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:1]:n01",
+      "series": "B",
+      "n_features": 1,
+      "explicit_polarity": {},
+      "name": "randomized_09[:1]",
+      "features": [
+        "redundancy"
+      ],
+      "size": 1,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:2]:n02:connectivity+",
+      "series": "B",
+      "n_features": 2,
+      "explicit_polarity": {
+        "connectivity": 1
+      },
+      "name": "randomized_09[:2]",
+      "features": [
+        "redundancy",
+        "connectivity"
+      ],
+      "size": 2,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:2]:n02:connectivity-",
+      "series": "B",
+      "n_features": 2,
+      "explicit_polarity": {
+        "connectivity": -1
+      },
+      "name": "randomized_09[:2]",
+      "features": [
+        "redundancy",
+        "connectivity"
+      ],
+      "size": 2,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:3]:n03:connectivity+position+",
+      "series": "B",
+      "n_features": 3,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_09[:3]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position"
+      ],
+      "size": 3,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:3]:n03:connectivity+position-",
+      "series": "B",
+      "n_features": 3,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_09[:3]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position"
+      ],
+      "size": 3,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:3]:n03:connectivity-position+",
+      "series": "B",
+      "n_features": 3,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_09[:3]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position"
+      ],
+      "size": 3,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:3]:n03:connectivity-position-",
+      "series": "B",
+      "n_features": 3,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_09[:3]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position"
+      ],
+      "size": 3,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:4]:n04:connectivity+position+",
+      "series": "B",
+      "n_features": 4,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_09[:4]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability"
+      ],
+      "size": 4,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:4]:n04:connectivity+position-",
+      "series": "B",
+      "n_features": 4,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_09[:4]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability"
+      ],
+      "size": 4,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:4]:n04:connectivity-position+",
+      "series": "B",
+      "n_features": 4,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_09[:4]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability"
+      ],
+      "size": 4,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:4]:n04:connectivity-position-",
+      "series": "B",
+      "n_features": 4,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_09[:4]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability"
+      ],
+      "size": 4,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:5]:n05:connectivity+position+",
+      "series": "B",
+      "n_features": 5,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_09[:5]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability",
+        "question_coverage"
+      ],
+      "size": 5,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:5]:n05:connectivity+position-",
+      "series": "B",
+      "n_features": 5,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_09[:5]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability",
+        "question_coverage"
+      ],
+      "size": 5,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:5]:n05:connectivity-position+",
+      "series": "B",
+      "n_features": 5,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_09[:5]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability",
+        "question_coverage"
+      ],
+      "size": 5,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:5]:n05:connectivity-position-",
+      "series": "B",
+      "n_features": 5,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_09[:5]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability",
+        "question_coverage"
+      ],
+      "size": 5,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:6]:n06:connectivity+position+",
+      "series": "B",
+      "n_features": 6,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_09[:6]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability",
+        "question_coverage",
+        "dense_score"
+      ],
+      "size": 6,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:6]:n06:connectivity+position-",
+      "series": "B",
+      "n_features": 6,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_09[:6]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability",
+        "question_coverage",
+        "dense_score"
+      ],
+      "size": 6,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:6]:n06:connectivity-position+",
+      "series": "B",
+      "n_features": 6,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_09[:6]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability",
+        "question_coverage",
+        "dense_score"
+      ],
+      "size": 6,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:6]:n06:connectivity-position-",
+      "series": "B",
+      "n_features": 6,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_09[:6]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability",
+        "question_coverage",
+        "dense_score"
+      ],
+      "size": 6,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:7]:n07:connectivity+position+",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_09[:7]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability",
+        "question_coverage",
+        "dense_score",
+        "token_cost"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:7]:n07:connectivity+position-",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_09[:7]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability",
+        "question_coverage",
+        "dense_score",
+        "token_cost"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:7]:n07:connectivity-position+",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_09[:7]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability",
+        "question_coverage",
+        "dense_score",
+        "token_cost"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:7]:n07:connectivity-position-",
+      "series": "B",
+      "n_features": 7,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_09[:7]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability",
+        "question_coverage",
+        "dense_score",
+        "token_cost"
+      ],
+      "size": 7,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:8]:n08:connectivity+position+",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_09[:8]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability",
+        "question_coverage",
+        "dense_score",
+        "token_cost",
+        "relevance"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:8]:n08:connectivity+position-",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_09[:8]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability",
+        "question_coverage",
+        "dense_score",
+        "token_cost",
+        "relevance"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:8]:n08:connectivity-position+",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_09[:8]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability",
+        "question_coverage",
+        "dense_score",
+        "token_cost",
+        "relevance"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:8]:n08:connectivity-position-",
+      "series": "B",
+      "n_features": 8,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_09[:8]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability",
+        "question_coverage",
+        "dense_score",
+        "token_cost",
+        "relevance"
+      ],
+      "size": 8,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:9]:n09:connectivity+position+",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_09[:9]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability",
+        "question_coverage",
+        "dense_score",
+        "token_cost",
+        "relevance",
+        "recency"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:9]:n09:connectivity+position-",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_09[:9]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability",
+        "question_coverage",
+        "dense_score",
+        "token_cost",
+        "relevance",
+        "recency"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:9]:n09:connectivity-position+",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_09[:9]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability",
+        "question_coverage",
+        "dense_score",
+        "token_cost",
+        "relevance",
+        "recency"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:9]:n09:connectivity-position-",
+      "series": "B",
+      "n_features": 9,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_09[:9]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability",
+        "question_coverage",
+        "dense_score",
+        "token_cost",
+        "relevance",
+        "recency"
+      ],
+      "size": 9,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:10]:n10:connectivity+position+",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": 1
+      },
+      "name": "randomized_09[:10]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability",
+        "question_coverage",
+        "dense_score",
+        "token_cost",
+        "relevance",
+        "recency",
+        "answer_type_match"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:10]:n10:connectivity+position-",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": 1,
+        "position": -1
+      },
+      "name": "randomized_09[:10]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability",
+        "question_coverage",
+        "dense_score",
+        "token_cost",
+        "relevance",
+        "recency",
+        "answer_type_match"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:10]:n10:connectivity-position+",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": 1
+      },
+      "name": "randomized_09[:10]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability",
+        "question_coverage",
+        "dense_score",
+        "token_cost",
+        "relevance",
+        "recency",
+        "answer_type_match"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    },
+    {
+      "cell_id": "B:randomized_09[:10]:n10:connectivity-position-",
+      "series": "B",
+      "n_features": 10,
+      "explicit_polarity": {
+        "connectivity": -1,
+        "position": -1
+      },
+      "name": "randomized_09[:10]",
+      "features": [
+        "redundancy",
+        "connectivity",
+        "position",
+        "reliability",
+        "question_coverage",
+        "dense_score",
+        "token_cost",
+        "relevance",
+        "recency",
+        "answer_type_match"
+      ],
+      "size": 10,
+      "ordering_criterion": "randomized",
+      "provenance": "seeded permutation 9 of base seed 20260919",
+      "seed": 20260919,
+      "admissible_for_experiment": true
+    }
+  ]
+}

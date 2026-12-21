@@ -1,0 +1,45 @@
+{
+  "features_available": [
+    "relevance",
+    "redundancy",
+    "token_cost",
+    "reliability",
+    "recency",
+    "position",
+    "dense_score",
+    "question_coverage",
+    "connectivity",
+    "answer_type_match"
+  ],
+  "G1_series_a_design_equal": true,
+  "G1_series_b_design_equal": true,
+  "series_b_done_cells": 135,
+  "G1_done_cells_are_design_prefix": true,
+  "n_records": 1000,
+  "n_discarded": 0,
+  "G2_ref_topk": {
+    "n_stored": 4000,
+    "n_fresh": 4000,
+    "keys_equal": true,
+    "n_mismatch": 0,
+    "examples": []
+  },
+  "G2_b_first": {
+    "cell_id": "B:randomized_00[:1]:n01:position+",
+    "n_stored": 4000,
+    "n_fresh": 4000,
+    "keys_equal": true,
+    "n_mismatch": 0,
+    "examples": []
+  },
+  "G2_b_last_done": {
+    "cell_id": "B:randomized_04[:10]:n10:connectivity-position+",
+    "n_stored": 4000,
+    "n_fresh": 4000,
+    "keys_equal": true,
+    "n_mismatch": 0,
+    "examples": []
+  },
+  "PASS": true,
+  "elapsed_s": 292.1
+}

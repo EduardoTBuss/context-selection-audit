@@ -1,0 +1,31 @@
+{
+  "valid": true,
+  "checks": [
+    "run manifest status is completed",
+    "reranker_scores.csv and curve.csv SHA-256 match the run manifest",
+    "model id/revision/config/weights hashes match I1's frozen values",
+    "all three normative documents match the run manifest",
+    "pipeline code hashes match the run manifest exactly",
+    "run commit registered: 20db9e46919ddb8331c05175da3dccff5c8cdb23",
+    "tracked working tree is clean at analysis time",
+    "reranker_scores.csv header matches the frozen schema",
+    "zero dev rows and every score equals stable_sigmoid(logit) in [0,1]",
+    "every row's split matches the cache-base split and pool_index matches the chunk_id's position in the cache-base pool",
+    "51,546-style row and question census matches the run's expected census",
+    "reranker_scores.csv is bijective with the recomputed cache-base pairs",
+    "curve.csv header matches the frozen schema",
+    "curve.csv has exactly 16 groups x 3689 identical test question IDs",
+    "oracle_ceiling is never below another arm at any (question, budget)",
+    "topk_relevance and oracle_ceiling recomputed point-by-point from the cache-base with the runner's own scoring/selection/recall functions and match curve.csv exactly",
+    "topk_relevance and reranker_topk declare zero HotpotQA labels consumed",
+    "reranker_plus_supervised declares zero dev questions and the expected training census",
+    "run manifest declares dev_rows_read == 0",
+    "exactly one GBM fit per frozen budget, seed 11, zero dev questions consumed; dynamic isolation (no label reaching the provider/feature/selector) is guaranteed by the commit's own test suite, whose code hash was verified in gate 1"
+  ],
+  "observed": {
+    "score_rows": 51546,
+    "train_questions": 1488,
+    "test_questions": 3689,
+    "curve_rows": 59024
+  }
+}

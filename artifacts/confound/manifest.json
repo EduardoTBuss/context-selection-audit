@@ -1,0 +1,86 @@
+{
+  "preregistration": "docs/preregistro/item6_controles_confundimento.md",
+  "metric": "gold paragraph recall (NOT task accuracy)",
+  "dataset": {
+    "repository": "hotpotqa/hotpot_qa",
+    "configuration": "distractor",
+    "split": "validation",
+    "n_questions": 1000,
+    "n_discarded": 0
+  },
+  "tokenizer_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "dense_channel": {
+    "dense_model_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "dense_model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "dense_pooling": "mean",
+    "dense_similarity": "cosine",
+    "dense_max_length": "256"
+  },
+  "features_available": [
+    "relevance",
+    "redundancy",
+    "token_cost",
+    "reliability",
+    "recency",
+    "position",
+    "dense_score",
+    "question_coverage",
+    "connectivity",
+    "answer_type_match"
+  ],
+  "budgets_in_family": [
+    256,
+    512,
+    1024
+  ],
+  "budgets_control_only": [
+    2048
+  ],
+  "seed": 20260919,
+  "n_draws": 10,
+  "projection_cache_policy": "pinned CORE5 + 1 current subset; previous subset evicted on key change",
+  "elapsed_seconds": 540.9,
+  "environment": {
+    "timestamp_utc": "2026-09-23T21:56:16.072347+00:00",
+    "python": "3.11.13 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:03:15) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "packages": {
+      "datasets": "4.5.0",
+      "transformers": "4.57.1",
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "torch": "2.7.1"
+    },
+    "git_commit": "917d7370e19ba3a7fad7deaef4ec8fd358fb7904",
+    "git_dirty": false,
+    "captured": "at run start, before any measurement"
+  },
+  "environment_at_end": {
+    "timestamp_utc": "2026-09-23T22:05:16.983875+00:00",
+    "python": "3.11.13 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:03:15) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "packages": {
+      "datasets": "4.5.0",
+      "transformers": "4.57.1",
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "torch": "2.7.1"
+    },
+    "git_commit": "917d7370e19ba3a7fad7deaef4ec8fd358fb7904",
+    "git_dirty": true
+  },
+  "artifact_sha256": {
+    "answer_type_census.json": "ee3c11682f261181abf6708b325bf9c9ecd12aa68c9762fdc37f4be904e20e14",
+    "escalation_ledger.json": "bb78916eb017333ecb7ec2fc12bd63c3e9c191067c764c0dc7b031a2d9ebc784",
+    "feature_correlations.json": "4360c5594aa2c2796e075cab482aac65aa38473ec098b300157f601b22e2370e",
+    "PROVENANCE_MIXED.md": "3129013e1f8ff01f9461a21c070deb8b1afbb08c54c978033aefa46210ef8da4",
+    "reference_arms.csv": "cff1753b6e5ca94704bcacf91cae07b5fec70b248d2c13e8c7dae2e4f4b9fc81",
+    "resume_guard_2026-09-23.json": "85d933a277a5ae769cdff3141229ccd9e8cc761859463f61d836cd107df32bd2",
+    "resume_guard_2026-09-23.py": "8f424847bfd909776a4ed92591c35755770ca49d0c77e6c1f60484d0053223fe",
+    "RETOMADA.md": "1b28a2560df3fd4118de30776835dec927b7c65d489a3d2c97355f8e2343e751",
+    "series_a_design.json": "cc22508a7bab05841b4adb1ee12b531499647b44d202636c27fb8e5d3b27cecc",
+    "series_a_rule_count.csv": "51367d5c4d06db5b96bf017eb355853b2199a0803be32b989261ce1d5e941867",
+    "series_b_design.json": "3d092b4ce8051e9ae982f4315e959a351ac2f1c9f63dacc1198b20993c6c4780",
+    "series_b_feature_set.csv": "025af538ea8af3e04eeddb843bfb0468491b3a764c4a98a7937f2db0fd69b5d0"
+  }
+}

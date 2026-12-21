@@ -1,0 +1,27 @@
+{
+  "experiment": "item 11 - oracle ceiling on the frozen test split",
+  "metric": "gold-paragraph recall. NOT task accuracy.",
+  "reading": "an upper bound on what ANY selector can reach at this budget",
+  "by_budget": {
+    "256": {
+      "mean_gold_recall": 0.8599891569531039,
+      "n_questions": 3689,
+      "reading": "a CEILING, never a method (pre-registration, section 5)"
+    },
+    "512": {
+      "mean_gold_recall": 0.9986446191379778,
+      "n_questions": 3689,
+      "reading": "a CEILING, never a method (pre-registration, section 5)"
+    },
+    "1024": {
+      "mean_gold_recall": 1.0,
+      "n_questions": 3689,
+      "reading": "a CEILING, never a method (pre-registration, section 5)"
+    },
+    "2048": {
+      "mean_gold_recall": 1.0,
+      "n_questions": 3689,
+      "reading": "a CEILING, never a method (pre-registration, section 5)"
+    }
+  }
+}

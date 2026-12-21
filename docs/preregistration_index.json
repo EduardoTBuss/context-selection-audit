@@ -1,0 +1,131 @@
+{
+  "note": "Commit ids and dates are those of the private development repository. They are internal timestamps, not third-party ones.",
+  "documents": [
+    {
+      "item": 2,
+      "file": "docs/preregistro/item2_replicacao_empate.md",
+      "sha256": "193343d1ee87e7de73bbc5133ee2293bf49bce2065b3ac4c501ddd6b3cb8dc58",
+      "first_commit": "05b69e702d52c04c093c2cd3e47bc645f82adaf0",
+      "first_commit_date": "2026-09-19T11:32:28-03:00",
+      "frozen_commit": "05b69e702d52c04c093c2cd3e47bc645f82adaf0",
+      "frozen_commit_date": "2026-09-19T11:32:28-03:00"
+    },
+    {
+      "item": 3,
+      "file": "docs/preregistro/item3_ablacao_features.md",
+      "sha256": "0cc6e8e24d9f978c66fc19e13b85722969477caf1668ddbdfa63ed462edb0439",
+      "first_commit": "4d785eb6909fa2088a9e8d00e1c5647934e28c32",
+      "first_commit_date": "2026-09-19T12:30:50-03:00",
+      "frozen_commit": "4d785eb6909fa2088a9e8d00e1c5647934e28c32",
+      "frozen_commit_date": "2026-09-19T12:30:50-03:00"
+    },
+    {
+      "item": 6,
+      "file": "docs/preregistro/item6_controles_confundimento.md",
+      "sha256": "393a104e02b729112e1fd56498b1d18a7663abf89dc807abbae79a088f780ba7",
+      "first_commit": "2eb2aa31b97e14d42c8dc328f54b23b21e9fdf3b",
+      "first_commit_date": "2026-09-19T17:27:52-03:00",
+      "frozen_commit": "2eb2aa31b97e14d42c8dc328f54b23b21e9fdf3b",
+      "frozen_commit_date": "2026-09-19T17:27:52-03:00"
+    },
+    {
+      "item": 7,
+      "file": "docs/preregistro/item7_rgb_reliability.md",
+      "sha256": "4f89748aee318ff837b080dff444d1d0abb89d29bb6b3a4c4621ccd2430c5e77",
+      "first_commit": "0e6461f2c547362f2527c8293d4b6b910fc2f19a",
+      "first_commit_date": "2026-09-19T18:46:52-03:00",
+      "frozen_commit": "0e6461f2c547362f2527c8293d4b6b910fc2f19a",
+      "frozen_commit_date": "2026-09-19T18:46:52-03:00"
+    },
+    {
+      "item": 11,
+      "file": "docs/preregistro/item11_curva_eficiencia_dado.md",
+      "sha256": "80e301db2061d28a116390be41d794ead019f9dab08b5905f0800e9151d65983",
+      "first_commit": "ed92a5c2e5401bea05aebe1063aa16ee80f4887a",
+      "first_commit_date": "2026-09-19T19:28:10-03:00",
+      "frozen_commit": "ed92a5c2e5401bea05aebe1063aa16ee80f4887a",
+      "frozen_commit_date": "2026-09-19T19:28:10-03:00"
+    },
+    {
+      "item": 11,
+      "file": "docs/preregistro/item11_decisoes_implementacao.md",
+      "sha256": "962349728d0073d2c89423577f92c93a8d7d57309bba5f9b352f87e2b7c8587f",
+      "first_commit": "8b91c23bfc97613ee7381303ffa5f598f5038d17",
+      "first_commit_date": "2026-09-19T20:32:36-03:00",
+      "frozen_commit": "57fa8cf7580d8e8868811896ddb3a8d7e23d2cab",
+      "frozen_commit_date": "2026-09-19T20:40:10-03:00"
+    },
+    {
+      "item": 11,
+      "file": "docs/reviews/stats_item11_adendo_execucao_pre_analise_2026-09-20.md",
+      "sha256": "dc239c61bb7477c838f186cddacc5ea1103c0eab8745b378115a07e005b005e2",
+      "first_commit": "a517537f477900f9d6f26669728f332b0964709e",
+      "first_commit_date": "2026-09-22T21:43:20-03:00",
+      "frozen_commit": "a517537f477900f9d6f26669728f332b0964709e",
+      "frozen_commit_date": "2026-09-22T21:43:20-03:00"
+    },
+    {
+      "item": 11,
+      "file": "docs/reviews/stats_item11_adendo_pre_run_2026-09-20.md",
+      "sha256": "1af034d20d7dd3ff83fc485e801cea9af65b20949eb37fe5b0b617153f0890d3",
+      "first_commit": "fa2d317b3041a54b372ffe60177d3f31638958df",
+      "first_commit_date": "2026-09-20T17:13:44-03:00",
+      "frozen_commit": "fa2d317b3041a54b372ffe60177d3f31638958df",
+      "frozen_commit_date": "2026-09-20T17:13:44-03:00"
+    },
+    {
+      "item": 11,
+      "file": "docs/reviews/stats_item11_plano_2026-09-19.md",
+      "sha256": "451d68c42930ba336440239780407b71c0f4d02689c3052ff49e4bb77c52320e",
+      "first_commit": "05115e18574f3d280cf2fdad1c720f5c412c8a72",
+      "first_commit_date": "2026-09-19T20:42:25-03:00",
+      "frozen_commit": "05115e18574f3d280cf2fdad1c720f5c412c8a72",
+      "frozen_commit_date": "2026-09-19T20:42:25-03:00"
+    },
+    {
+      "item": 12,
+      "file": "docs/preregistro/item12_decisoes_implementacao_pre_run_2026-09-22.md",
+      "sha256": "470c09d4ad9910de9b3c3e0fd13b4734244458c6365d6e7521f9e0a7687033ce",
+      "first_commit": "89ed1824df69c065bab1fce39f634ecb3f590230",
+      "first_commit_date": "2026-09-22T22:13:45-03:00",
+      "frozen_commit": "89ed1824df69c065bab1fce39f634ecb3f590230",
+      "frozen_commit_date": "2026-09-22T22:13:45-03:00"
+    },
+    {
+      "item": 12,
+      "file": "docs/preregistro/item12_reranker_cross_encoder.md",
+      "sha256": "90a92dfda5922c9f07e7deb6695ad2ecfaea455afc3221147ea066922bce3cf1",
+      "first_commit": "5edd12c316b1f827ca9bdb7575b56346616538a1",
+      "first_commit_date": "2026-09-19T20:36:30-03:00",
+      "frozen_commit": "5edd12c316b1f827ca9bdb7575b56346616538a1",
+      "frozen_commit_date": "2026-09-19T20:36:30-03:00"
+    },
+    {
+      "item": 12,
+      "file": "docs/reviews/stats_item12_plano_pre_run_2026-09-22.md",
+      "sha256": "a5c8c85673312759908ef4e108432e26f4ae7a782dce607d7e536a05b23353df",
+      "first_commit": "89ed1824df69c065bab1fce39f634ecb3f590230",
+      "first_commit_date": "2026-09-22T22:13:45-03:00",
+      "frozen_commit": "89ed1824df69c065bab1fce39f634ecb3f590230",
+      "frozen_commit_date": "2026-09-22T22:13:45-03:00"
+    },
+    {
+      "item": 13,
+      "file": "docs/preregistro/item13_transferencia_musique.md",
+      "sha256": "cc3d5fa7b9447487a5b59ec823099873d864235da264a5d291d09e99b4eb3f2b",
+      "first_commit": "aa29809a3a53fdce0f9bb2acd8327f7c35ab8713",
+      "first_commit_date": "2026-09-23T17:39:43-03:00",
+      "frozen_commit": "1ad2d0094ea3b43c6fa654d75519270bdb0f46fa",
+      "frozen_commit_date": "2026-09-23T17:57:09-03:00"
+    },
+    {
+      "item": 13,
+      "file": "docs/reviews/stats_item13_plano_pre_run_2026-09-23.md",
+      "sha256": "791f95273aa260f2fb3815d7144d64903f1a7b96f74fb901f73fcc73c9f37fa4",
+      "first_commit": "dc9a31524198035e045d325b5e080b7409374193",
+      "first_commit_date": "2026-09-23T17:55:04-03:00",
+      "frozen_commit": "1ad2d0094ea3b43c6fa654d75519270bdb0f46fa",
+      "frozen_commit_date": "2026-09-23T17:57:09-03:00"
+    }
+  ]
+}

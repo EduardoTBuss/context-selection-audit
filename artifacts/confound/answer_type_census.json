@@ -1,0 +1,12 @@
+{
+  "dataset": "hotpotqa",
+  "n_questions": 1000,
+  "census": {
+    "unknown": 601,
+    "person": 204,
+    "number": 33,
+    "date": 76,
+    "location": 86
+  },
+  "reading": "'unknown' is the share of questions where feature 10 degenerates to the declared 0.5 for the whole pool (pre-registration P6)."
+}

@@ -1,0 +1,122 @@
+{
+  "experiment": "preregistered_hotpotqa_fuzzy_topk_tie_replication",
+  "metric": "gold paragraph recall per question (not task accuracy)",
+  "paired_difference": "fuzzy_20rules minus topk_relevance",
+  "confidence_interval": "question-grouped percentile bootstrap",
+  "holm_family": [
+    256,
+    512,
+    1024,
+    2048
+  ],
+  "budgets": {
+    "256": {
+      "n_questions": 1000,
+      "mean_gold_recall": {
+        "topk_relevance": 0.647,
+        "fuzzy_20rules": 0.6385
+      },
+      "paired_mean_difference_fuzzy_minus_topk": -0.0085,
+      "bootstrap_95_percent_ci": {
+        "low": -0.019,
+        "high": 0.0015
+      },
+      "bootstrap_resamples": 10000,
+      "bootstrap_seed": 20260919,
+      "cohen_dz": -0.05106652181744479,
+      "cohen_dz_note": null,
+      "wilcoxon": {
+        "statistic": 1809.0,
+        "pvalue_raw": 0.10645614055884588,
+        "zero_method": "wilcox",
+        "pairs_exactly_zero": 907,
+        "note": null,
+        "pvalue_holm": 0.1665290333271008,
+        "reject_after_holm_at_0.05": false
+      },
+      "equivalence_margin_recall_points": 0.02,
+      "verdict": "empate sobrevive"
+    },
+    "512": {
+      "n_questions": 1000,
+      "mean_gold_recall": {
+        "topk_relevance": 0.809,
+        "fuzzy_20rules": 0.7975
+      },
+      "paired_mean_difference_fuzzy_minus_topk": -0.0115,
+      "bootstrap_95_percent_ci": {
+        "low": -0.0215,
+        "high": -0.001
+      },
+      "bootstrap_resamples": 10000,
+      "bootstrap_seed": 20260919,
+      "cohen_dz": -0.07045225747319647,
+      "cohen_dz_note": null,
+      "wilcoxon": {
+        "statistic": 2000.0,
+        "pvalue_raw": 0.02610851580673107,
+        "zero_method": "wilcox",
+        "pairs_exactly_zero": 899,
+        "note": null,
+        "pvalue_holm": 0.10443406322692428,
+        "reject_after_holm_at_0.05": false
+      },
+      "equivalence_margin_recall_points": 0.02,
+      "verdict": "empate nao sobrevive"
+    },
+    "1024": {
+      "n_questions": 1000,
+      "mean_gold_recall": {
+        "topk_relevance": 0.929,
+        "fuzzy_20rules": 0.9185
+      },
+      "paired_mean_difference_fuzzy_minus_topk": -0.0105,
+      "bootstrap_95_percent_ci": {
+        "low": -0.0205,
+        "high": 0.0
+      },
+      "bootstrap_resamples": 10000,
+      "bootstrap_seed": 20260919,
+      "cohen_dz": -0.06312552279673672,
+      "cohen_dz_note": null,
+      "wilcoxon": {
+        "statistic": 2376.0,
+        "pvalue_raw": 0.04623607144374413,
+        "zero_method": "wilcox",
+        "pairs_exactly_zero": 892,
+        "note": null,
+        "pvalue_holm": 0.13870821433123237,
+        "reject_after_holm_at_0.05": false
+      },
+      "equivalence_margin_recall_points": 0.02,
+      "verdict": "indeterminado"
+    },
+    "2048": {
+      "n_questions": 1000,
+      "mean_gold_recall": {
+        "topk_relevance": 0.998,
+        "fuzzy_20rules": 0.9965
+      },
+      "paired_mean_difference_fuzzy_minus_topk": -0.0015,
+      "bootstrap_95_percent_ci": {
+        "low": -0.0035,
+        "high": 0.0
+      },
+      "bootstrap_resamples": 10000,
+      "bootstrap_seed": 20260919,
+      "cohen_dz": -0.05482716529388044,
+      "cohen_dz_note": null,
+      "wilcoxon": {
+        "statistic": 0.0,
+        "pvalue_raw": 0.0832645166635504,
+        "zero_method": "wilcox",
+        "pairs_exactly_zero": 997,
+        "note": null,
+        "pvalue_holm": 0.1665290333271008,
+        "reject_after_holm_at_0.05": false
+      },
+      "equivalence_margin_recall_points": 0.02,
+      "verdict": "empate sobrevive"
+    }
+  }
+}

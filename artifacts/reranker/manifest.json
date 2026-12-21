@@ -1,0 +1,612 @@
+{
+  "schema_version": 1,
+  "environment_at_start": {
+    "timestamp_utc": "2026-09-23T11:03:40.594757+00:00",
+    "python": "3.11.13 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:03:15) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "packages": {
+      "datasets": "4.5.0",
+      "transformers": "4.57.1",
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "torch": "2.7.1"
+    },
+    "git_commit": "20db9e46919ddb8331c05175da3dccff5c8cdb23",
+    "git_dirty": true,
+    "captured": "at run start, before any measurement",
+    "git_tracked_dirty": false,
+    "git_commit_verified_against_head": true
+  },
+  "text_hash_method": "sha256_crlf_to_lf",
+  "code": {
+    "files": {
+      "scripts/run_data_efficiency.py": "5ab6c6393d14851106b4292b33fed616e5b5e0b990da2c849a13d4f430777ede",
+      "scripts/run_item12_reranker.py": "3bb39103483c8ea4c287f601193d0eadb64533bfdef48c68533e972c7d6da0e8",
+      "src/fuzzy_context/__init__.py": "8d9e4ab4a09a8914d06e0d9f30a24642475c6e84f9531e969aa71a32213e8ee7",
+      "src/fuzzy_context/analysis/__init__.py": "a61c62229d8ec6a1b0d1cef8e8b8f22968df7303a620758cc08d4c8729616396",
+      "src/fuzzy_context/analysis/ablation.py": "5972c371d7727f6f74f4216cc5590f1420e13f6ff1b7652c92a9cdc8ecbcd25c",
+      "src/fuzzy_context/analysis/feasibility.py": "4c3998628f90cf8a28cc82f5ad43bb177b4a69fa80abf65033d5a58592a4717c",
+      "src/fuzzy_context/data/__init__.py": "19af45246344a7b786352ce88a5f7ce2bb71903f170fe3be6fee04ee8ba8014f",
+      "src/fuzzy_context/data/cross_encoder_provider.py": "15748710fd3699e4b34ccc75907d10c0cdca384376c4150438d8c5c75ba619b3",
+      "src/fuzzy_context/data/dense_provider.py": "78fe7d37128c95cbb81a68aa043f09076938b94ecdf75e53d875e029ddd8fe6c",
+      "src/fuzzy_context/data/features.py": "d83ba9f50bf2c07c271f1cccda701628b03d36511d1bb67d11c970f673cea541",
+      "src/fuzzy_context/data/hotpotqa.py": "9c4d6ab7e9580232ab951a1aaeb71218f607c86575f7b25ce4a73bfa3f94d0f5",
+      "src/fuzzy_context/data/musique.py": "5c233ec8ca5af61dd032921123059aa9440b0f87e7888bcf635422fa6a67123f",
+      "src/fuzzy_context/data/records.py": "c2e19949469433bce3268657f74baff7dcf5aaf2c6cf95f4bf50ecfa635899e4",
+      "src/fuzzy_context/data/tabular.py": "f198d6c5e86a8b4d71a83503dd3a3314ba5b9971024d364f2aca384e11b4763a",
+      "src/fuzzy_context/data/tokenization.py": "afab631d9220c4d8b3aa46d6c1858d315d06be5310b780c9522f387988362ec5",
+      "src/fuzzy_context/engine/__init__.py": "0fecc57e5e19836f099b10aaaf9544049a62e99e3c983f0dc2d0068c5bd96aab",
+      "src/fuzzy_context/engine/fuzzy_rules.py": "b1b71033ba8b53438a257efc4421fa14ea4aab221873a81f188f36bd06cad22c",
+      "src/fuzzy_context/engine/rule_subsets.py": "6e18ae66f73424dd522c350b7a1e8476d9b53201c8c88810c096f64cf9e351e7",
+      "src/fuzzy_context/evaluation/__init__.py": "955a22f7e02e2f0b904221024cc981d2f0a863aeaf890ee2025c55f64f37477a",
+      "src/fuzzy_context/evaluation/protocol.py": "a7ad8e3fb1dd2fee8c8576fd93fa5bc3a3dbaaefd568fbb6b3bb7d7cb7379a3f",
+      "src/fuzzy_context/evaluation/splits.py": "4d13bde5e70a203cf9975491ae19c32699b17452e44724a796302bc43e6179e5",
+      "src/fuzzy_context/experiments/__init__.py": "913baf54f8ef4735bd6aea8e7a40cec175f54f7516d20a8b0ea82e24d7b1f326",
+      "src/fuzzy_context/experiments/confound_grid.py": "699585fbc4a91f2c333c4f08e27750501b8f0a429a24d23edc63eb9951e8984b",
+      "src/fuzzy_context/experiments/data_efficiency.py": "d1b2fb150fd52e547ecd6a915fb8de6373ba12c3d8fd34f04a3c760dea44c356",
+      "src/fuzzy_context/experiments/escalation.py": "dcc4e96014c63bcb1c3d8013ebbff793c2e1f5a50d3ea8fbcff7ebd1dd5d3a32",
+      "src/fuzzy_context/experiments/feature_cache.py": "556beb00cf89402c97db5731573050ee6e68b7a0ebed9fa93261af7af2496e89",
+      "src/fuzzy_context/experiments/reranker.py": "6f32097daf48eaf6e62bffd4f50905f58d60d25c47ae40bbeb755179ee365b67",
+      "src/fuzzy_context/experiments/reranker_analysis.py": "6d257221ee96e3e5cc4f1c13f3c911f8de3120cdf0cb2b263cf7da3e9b1d8f11",
+      "src/fuzzy_context/experiments/reranker_cache.py": "ed06a433a1ba3a7ad47f3d1e2f2070d979959dc8f014e27b2c8caf440df28aa9",
+      "src/fuzzy_context/experiments/runtime.py": "f40551372cd5f044c44cfb2fe4c1ee1d71704cebe98578d1399be585d28f2e6d",
+      "src/fuzzy_context/experiments/scoring.py": "d9e272f338a9ee963e2c8df9527ed4c1683917f2830473b05b6e29f406edd41b",
+      "src/fuzzy_context/features/__init__.py": "4a3190bf79e1eda41a087feac059344853061ca79b3de89587e7327a6b09207c",
+      "src/fuzzy_context/features/answer_type.py": "ecb0faf14ba72b7f40754feaddbe9cc86637d32dbdfc177c78ca1a266cdb3743",
+      "src/fuzzy_context/features/connectivity.py": "fab64e643e60115348ec368f04485e7d517742e88b62f311a54186b13fd5efa2",
+      "src/fuzzy_context/features/coverage.py": "a96af19f4c60a724f0ebc98c38718731d899f4e673b57a4d0bfe12866d2124ff",
+      "src/fuzzy_context/features/cross_encoder.py": "3366dbe2d74d1a5cde3d9c5ecd070167b28e0716a9e6fc65c0d143a1ea5e6475",
+      "src/fuzzy_context/features/dense.py": "a4996603634a9105e6aed8b79bce414c58f4266fdb9bd73528d40a016f807ea5",
+      "src/fuzzy_context/features/extractors.py": "936471830f1fc32a8b2113824c4847964d2883d3219a278d790ae54cf955ce15",
+      "src/fuzzy_context/features/positional.py": "12be7098f9b96e208cec549b220d0ff6e4fd6e97be620191efe7feb1af6b9b00",
+      "src/fuzzy_context/features/primitives.py": "ba409adc522fc3d664900042052fd05272aa756effd41ac003988f353ad6aac7",
+      "src/fuzzy_context/features/registry.py": "8f755d96f12b4f2347e131a7cb5ccc728359be01b99b19e568bf84ce6a90ef19",
+      "src/fuzzy_context/features/subsets.py": "37ed9220bd8f1335c0c6d7d92b63e7b0d36c4473168e787c564d40bca65c72d3",
+      "src/fuzzy_context/llm/__init__.py": "5ecb16651b48ff6b01b00625d7410e7b15d1f03e6c184985a4effc612305a8d1",
+      "src/fuzzy_context/llm/catalog.py": "ec4b8b2d481c6acb38867da14c48c7bf4c9afed4efea14d2c0b4b539c983b0e8",
+      "src/fuzzy_context/llm/checkpoint.py": "3c9962a6524512784271ca786569ec401b2c7b91078aaa82f58c8eda1412dcd4",
+      "src/fuzzy_context/llm/cli.py": "c56cd373400acd651d985df245212126afdae00891faff78261bc5581bf8539c",
+      "src/fuzzy_context/llm/executor.py": "447d22429b4dbda194ad1f28b07ea35e52c62f61564d2e73d04b1cb765e80d36",
+      "src/fuzzy_context/llm/identity.py": "20d5c87e8bb00f891a9345a043ea5c17d7faa8b8021a4e4e6e037024227b0951",
+      "src/fuzzy_context/llm/inputs.py": "7122a1b1c76df56fe54945d2fdb0cd5336d16d6e25c986a8005bb9b7fd056ce9",
+      "src/fuzzy_context/llm/planning.py": "a140c42e55216608b9848c6d4c6b7c1b405d394d8f1dd3376dfa33344a374866",
+      "src/fuzzy_context/llm/prompts.py": "f3d55b1f2a0e3e861c815b983daf68d952e30bf9e82f71f6d43451a2058b9953",
+      "src/fuzzy_context/llm/runner.py": "cbd6ac290b61e2975ba6dd3ed188555e52ae2441275b2242d1e39a5832149e8b",
+      "src/fuzzy_context/llm/scorer.py": "05d490bc9ce0f8221dcb4b8c5bcd4e1fff3ac91b00780da8aae7a369951d6cc4",
+      "src/fuzzy_context/models/__init__.py": "c9060a7ddba1dfdfc2cb28f4fe419f54cbfae323684b43166a82a9bf4144f734",
+      "src/fuzzy_context/models/base.py": "5c83cdf12181b59a7a3466d64c146128e0762b70f1f8564a6e04af57cbb3077e",
+      "src/fuzzy_context/models/features.py": "6c185313c4f04d9bb42342c991e22beb999ed9a4a6482a908b2b8cef3db6925f",
+      "src/fuzzy_context/models/reranker.py": "6a215cc9ad0bbccca4c16a7499213910309ecafd220d5bd2f1874f7a2e1c13cf",
+      "src/fuzzy_context/models/supervised.py": "c397a71021e317e7a269c993bbbd10bf49c4560fafa690e5d5f794536dcfeffa",
+      "src/fuzzy_context/schemas.py": "c1263193fb84f1396780d044e1350f457c7e368f17ebb415c4816d0ce60899e1",
+      "src/fuzzy_context/selectors/__init__.py": "72ed5f73b92178d6880b80fe929d62cf797dab933ed2f5ad552e781f4fa3d251",
+      "src/fuzzy_context/selectors/_common.py": "b791785bc3f41023a9871dfcc0dfaae72e6ab64c2d943f513999774c85855e68",
+      "src/fuzzy_context/selectors/adaptive_fuzzy_selector.py": "4b5ffd6677a3b5eac1c65987d670426739ed607899b59fcac19254ed6fd77a1a",
+      "src/fuzzy_context/selectors/aggregate_selector.py": "03cba383ef59ec842770250adb4d7e7117a5d1e422cfcdcb57f7ba430459f2b7",
+      "src/fuzzy_context/selectors/baseline_topk.py": "3a54860b923df896cc807ecbacf8126a30c06a2ce7ac0a1ee3060e9d39ae3d8d"
+    },
+    "pipeline_sha256": "cf9981a17cb6c75ca2d6ea9ccd3490279ca3b469fea2f824a99427e8e9bc8591"
+  },
+  "normative_documents": {
+    "docs/preregistro/item12_reranker_cross_encoder.md": {
+      "sha256": "90a92dfda5922c9f07e7deb6695ad2ecfaea455afc3221147ea066922bce3cf1"
+    },
+    "docs/preregistro/item12_decisoes_implementacao_pre_run_2026-09-22.md": {
+      "sha256": "470c09d4ad9910de9b3c3e0fd13b4734244458c6365d6e7521f9e0a7687033ce"
+    },
+    "docs/reviews/stats_item12_plano_pre_run_2026-09-22.md": {
+      "sha256": "a5c8c85673312759908ef4e108432e26f4ae7a782dce607d7e536a05b23353df"
+    }
+  },
+  "cache": {
+    "path": "C:\\repositorio\\fuzzy-context-harness\\artifacts\\cache\\hotpotqa_feature_cache.csv",
+    "sha256": "c3e728608de9d40caae4d24b8d038d918134d1951956f4db3adc86931eb6217a",
+    "manifest": {
+      "path": "C:\\repositorio\\fuzzy-context-harness\\artifacts\\cache\\manifest.json",
+      "sha256": "5b9eb41a2eb248d63af473e9b0470192d6483f4da2f88a0b286a84c768df0665",
+      "recorded_cache_sha256": "c3e728608de9d40caae4d24b8d038d918134d1951956f4db3adc86931eb6217a"
+    }
+  },
+  "splits": {
+    "path": "C:\\repositorio\\fuzzy-context-harness\\artifacts\\splits\\hotpotqa_splits.json",
+    "sha256": "81e99ad9456529bea6a92883838c4942d8c1a41e3a5e56f37f3d0b703d8b6505",
+    "digest_sha256": "b7a90bc5f3db2841400725478dd6a85d90192f35a4feb64203d2fddf0eb7213d",
+    "counts": {
+      "train": 1488,
+      "dev": 2228,
+      "test": 3689
+    }
+  },
+  "model": {
+    "cross_encoder_model_id": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "cross_encoder_model_revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+    "cross_encoder_config_sha256": "380e02c93f431831be65d99a4e7e5f67c133985bf2e77d9d4eba46847190bacc",
+    "cross_encoder_weights_file": "model.safetensors",
+    "cross_encoder_weights_sha256": "821d1aa69520101d6e0737f78a042ae25b19e5cb9160701909d10434f4aeb0ae",
+    "cross_encoder_upstream_config_name_or_path": "cross-encoder/ms-marco-MiniLM-L-12-v2",
+    "cross_encoder_device": "cpu",
+    "cross_encoder_dtype": "float32",
+    "cross_encoder_local_files_only": true,
+    "cross_encoder_use_safetensors": true,
+    "cross_encoder_pair_order": [
+      "question",
+      "paragraph"
+    ],
+    "cross_encoder_max_length": 512,
+    "cross_encoder_truncation": "longest_first",
+    "cross_encoder_padding": "longest_in_batch",
+    "cross_encoder_batch_size": 32,
+    "cross_encoder_output": "single_logit",
+    "cross_encoder_score_transform": "stable_sigmoid",
+    "snapshot_path": "C:\\Users\\eduar\\.cache\\huggingface\\hub\\models--cross-encoder--ms-marco-MiniLM-L-6-v2\\snapshots\\233902d25c440f23af6f7d6e94d2946bac0bee0a",
+    "actual_file_sha256": {
+      "config.json": "380e02c93f431831be65d99a4e7e5f67c133985bf2e77d9d4eba46847190bacc",
+      "model.safetensors": "821d1aa69520101d6e0737f78a042ae25b19e5cb9160701909d10434f4aeb0ae"
+    },
+    "tokenizer_file_sha256": {
+      "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "special_tokens_map.json": "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6"
+    },
+    "torch_version": "2.7.1+cpu",
+    "transformers_version": "4.57.1",
+    "torch_num_threads": 10,
+    "tokenizers_version": "0.22.1",
+    "huggingface_hub_version": "0.36.0",
+    "scikit_learn_version": "1.7.0"
+  },
+  "matrix": {
+    "arms": [
+      "topk_relevance",
+      "reranker_topk",
+      "oracle_ceiling",
+      "reranker_plus_supervised"
+    ],
+    "budgets": [
+      256,
+      512,
+      1024,
+      2048
+    ],
+    "groups": [
+      {
+        "key": "topk_relevance:budget=256",
+        "arm": "topk_relevance",
+        "budget_tokens": 256,
+        "in_family": true
+      },
+      {
+        "key": "reranker_topk:budget=256",
+        "arm": "reranker_topk",
+        "budget_tokens": 256,
+        "in_family": true
+      },
+      {
+        "key": "oracle_ceiling:budget=256",
+        "arm": "oracle_ceiling",
+        "budget_tokens": 256,
+        "in_family": true
+      },
+      {
+        "key": "reranker_plus_supervised:budget=256",
+        "arm": "reranker_plus_supervised",
+        "budget_tokens": 256,
+        "in_family": true
+      },
+      {
+        "key": "topk_relevance:budget=512",
+        "arm": "topk_relevance",
+        "budget_tokens": 512,
+        "in_family": true
+      },
+      {
+        "key": "reranker_topk:budget=512",
+        "arm": "reranker_topk",
+        "budget_tokens": 512,
+        "in_family": true
+      },
+      {
+        "key": "oracle_ceiling:budget=512",
+        "arm": "oracle_ceiling",
+        "budget_tokens": 512,
+        "in_family": true
+      },
+      {
+        "key": "reranker_plus_supervised:budget=512",
+        "arm": "reranker_plus_supervised",
+        "budget_tokens": 512,
+        "in_family": true
+      },
+      {
+        "key": "topk_relevance:budget=1024",
+        "arm": "topk_relevance",
+        "budget_tokens": 1024,
+        "in_family": true
+      },
+      {
+        "key": "reranker_topk:budget=1024",
+        "arm": "reranker_topk",
+        "budget_tokens": 1024,
+        "in_family": true
+      },
+      {
+        "key": "oracle_ceiling:budget=1024",
+        "arm": "oracle_ceiling",
+        "budget_tokens": 1024,
+        "in_family": true
+      },
+      {
+        "key": "reranker_plus_supervised:budget=1024",
+        "arm": "reranker_plus_supervised",
+        "budget_tokens": 1024,
+        "in_family": true
+      },
+      {
+        "key": "topk_relevance:budget=2048",
+        "arm": "topk_relevance",
+        "budget_tokens": 2048,
+        "in_family": false
+      },
+      {
+        "key": "reranker_topk:budget=2048",
+        "arm": "reranker_topk",
+        "budget_tokens": 2048,
+        "in_family": false
+      },
+      {
+        "key": "oracle_ceiling:budget=2048",
+        "arm": "oracle_ceiling",
+        "budget_tokens": 2048,
+        "in_family": false
+      },
+      {
+        "key": "reranker_plus_supervised:budget=2048",
+        "arm": "reranker_plus_supervised",
+        "budget_tokens": 2048,
+        "in_family": false
+      }
+    ],
+    "expected_groups": 16,
+    "expected_questions_per_group": 3689,
+    "expected_curve_rows": 59024,
+    "gbm_seed": 11,
+    "cross_encoder_batch_size": 32,
+    "cross_encoder_max_length": 512,
+    "cross_encoder_batching": "per_question_pool"
+  },
+  "schemas": {
+    "reranker_scores.csv": [
+      "question_id",
+      "split",
+      "chunk_id",
+      "pool_index",
+      "logit",
+      "cross_encoder_score"
+    ],
+    "curve.csv": [
+      "arm",
+      "budget_tokens",
+      "in_family",
+      "question_id",
+      "gold_recall",
+      "selected_tokens",
+      "n_selected"
+    ]
+  },
+  "question_sets": {
+    "train": {
+      "count": 1488,
+      "sha256": "99ac985973e7e34e3c74b0b0098941677a6a1b1af8e79e3a2f60a717197d4f44"
+    },
+    "test": {
+      "count": 3689,
+      "sha256": "0e92e0fac140314a4630d85441a4ce881b5556162d4dff6ca18687f3e457c718"
+    }
+  },
+  "arm_identities": {
+    "topk_relevance": {
+      "name": "topk_relevance",
+      "score_source": "fuzzy_context.experiments.scoring.relevance_scores",
+      "labels_consumed_hotpotqa": 0
+    },
+    "reranker_topk": {
+      "name": "reranker_topk",
+      "score_source": "cross_encoder_score",
+      "cross_encoder_model_id": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "cross_encoder_model_revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+      "labels_consumed_hotpotqa": 0,
+      "external_supervision": "MS MARCO"
+    },
+    "oracle_ceiling": {
+      "name": "oracle_ceiling",
+      "score_source": "fuzzy_context.experiments.scoring.oracle_scores_for_pool",
+      "is_ceiling_not_method": true
+    },
+    "reranker_plus_supervised": {
+      "name": "reranker_plus_supervised",
+      "estimator": "HistGradientBoostingClassifier",
+      "hyperparameters": {
+        "categorical_features": "from_dtype",
+        "class_weight": null,
+        "early_stopping": "auto",
+        "interaction_cst": null,
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "loss": "log_loss",
+        "max_bins": 255,
+        "max_depth": 3,
+        "max_features": 1.0,
+        "max_iter": 100,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "random_state": 11,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "sklearn_version": "1.7.0",
+      "features": [
+        "relevance",
+        "redundancy",
+        "token_cost",
+        "reliability",
+        "recency",
+        "position",
+        "dense_score",
+        "question_coverage",
+        "connectivity",
+        "answer_type_match",
+        "cross_encoder"
+      ],
+      "training_questions": 1488,
+      "dev_questions_consumed": 0
+    }
+  },
+  "experiment": "item 12 - pinned cross-encoder reranker",
+  "metric": "gold-paragraph recall. NOT task accuracy. No generative LLM was called.",
+  "status": "completed",
+  "started_at": "2026-09-23T11:03:45.437072+00:00",
+  "finished_at": "2026-09-23T11:26:07.695985+00:00",
+  "resumed_at": null,
+  "gbm_fits": {
+    "256": {
+      "name": "reranker_plus_supervised",
+      "estimator": "HistGradientBoostingClassifier",
+      "hyperparameters": {
+        "categorical_features": "from_dtype",
+        "class_weight": null,
+        "early_stopping": "auto",
+        "interaction_cst": null,
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "loss": "log_loss",
+        "max_bins": 255,
+        "max_depth": 3,
+        "max_features": 1.0,
+        "max_iter": 100,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "random_state": 11,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "sklearn_version": "1.7.0",
+      "features": [
+        "relevance",
+        "redundancy",
+        "token_cost",
+        "reliability",
+        "recency",
+        "position",
+        "dense_score",
+        "question_coverage",
+        "connectivity",
+        "answer_type_match",
+        "cross_encoder"
+      ],
+      "budget_tokens": 256,
+      "labels_consumed_questions": 1488,
+      "labels_consumed_paragraphs": 14830,
+      "positive_labels": 2976,
+      "positive_rate_in_training": 0.20067430883344572,
+      "dev_questions_consumed": 0,
+      "n_training_paragraphs": 14830,
+      "early_stopping_auto_threshold_crossed": true,
+      "do_early_stopping_": true,
+      "n_iter_": 100,
+      "validation_fraction": 0.1
+    },
+    "512": {
+      "name": "reranker_plus_supervised",
+      "estimator": "HistGradientBoostingClassifier",
+      "hyperparameters": {
+        "categorical_features": "from_dtype",
+        "class_weight": null,
+        "early_stopping": "auto",
+        "interaction_cst": null,
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "loss": "log_loss",
+        "max_bins": 255,
+        "max_depth": 3,
+        "max_features": 1.0,
+        "max_iter": 100,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "random_state": 11,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "sklearn_version": "1.7.0",
+      "features": [
+        "relevance",
+        "redundancy",
+        "token_cost",
+        "reliability",
+        "recency",
+        "position",
+        "dense_score",
+        "question_coverage",
+        "connectivity",
+        "answer_type_match",
+        "cross_encoder"
+      ],
+      "budget_tokens": 512,
+      "labels_consumed_questions": 1488,
+      "labels_consumed_paragraphs": 14830,
+      "positive_labels": 2976,
+      "positive_rate_in_training": 0.20067430883344572,
+      "dev_questions_consumed": 0,
+      "n_training_paragraphs": 14830,
+      "early_stopping_auto_threshold_crossed": true,
+      "do_early_stopping_": true,
+      "n_iter_": 100,
+      "validation_fraction": 0.1
+    },
+    "1024": {
+      "name": "reranker_plus_supervised",
+      "estimator": "HistGradientBoostingClassifier",
+      "hyperparameters": {
+        "categorical_features": "from_dtype",
+        "class_weight": null,
+        "early_stopping": "auto",
+        "interaction_cst": null,
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "loss": "log_loss",
+        "max_bins": 255,
+        "max_depth": 3,
+        "max_features": 1.0,
+        "max_iter": 100,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "random_state": 11,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "sklearn_version": "1.7.0",
+      "features": [
+        "relevance",
+        "redundancy",
+        "token_cost",
+        "reliability",
+        "recency",
+        "position",
+        "dense_score",
+        "question_coverage",
+        "connectivity",
+        "answer_type_match",
+        "cross_encoder"
+      ],
+      "budget_tokens": 1024,
+      "labels_consumed_questions": 1488,
+      "labels_consumed_paragraphs": 14830,
+      "positive_labels": 2976,
+      "positive_rate_in_training": 0.20067430883344572,
+      "dev_questions_consumed": 0,
+      "n_training_paragraphs": 14830,
+      "early_stopping_auto_threshold_crossed": true,
+      "do_early_stopping_": true,
+      "n_iter_": 100,
+      "validation_fraction": 0.1
+    },
+    "2048": {
+      "name": "reranker_plus_supervised",
+      "estimator": "HistGradientBoostingClassifier",
+      "hyperparameters": {
+        "categorical_features": "from_dtype",
+        "class_weight": null,
+        "early_stopping": "auto",
+        "interaction_cst": null,
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "loss": "log_loss",
+        "max_bins": 255,
+        "max_depth": 3,
+        "max_features": 1.0,
+        "max_iter": 100,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "random_state": 11,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "sklearn_version": "1.7.0",
+      "features": [
+        "relevance",
+        "redundancy",
+        "token_cost",
+        "reliability",
+        "recency",
+        "position",
+        "dense_score",
+        "question_coverage",
+        "connectivity",
+        "answer_type_match",
+        "cross_encoder"
+      ],
+      "budget_tokens": 2048,
+      "labels_consumed_questions": 1488,
+      "labels_consumed_paragraphs": 14830,
+      "positive_labels": 2976,
+      "positive_rate_in_training": 0.20067430883344572,
+      "dev_questions_consumed": 0,
+      "n_training_paragraphs": 14830,
+      "early_stopping_auto_threshold_crossed": true,
+      "do_early_stopping_": true,
+      "n_iter_": 100,
+      "validation_fraction": 0.1
+    }
+  },
+  "counts": {
+    "score_questions_expected": 5177,
+    "score_questions_actual": 5177,
+    "score_rows_expected": 51546,
+    "score_rows_actual": 51546,
+    "curve_groups_expected": 16,
+    "curve_groups_actual": 16,
+    "curve_rows_expected": 59024,
+    "curve_rows_actual": 59024
+  },
+  "dev_rows_read": 0,
+  "outputs": {
+    "reranker_scores.csv": {
+      "path": "C:\\repositorio\\fuzzy-context-harness\\artifacts\\reranker\\reranker_scores.csv",
+      "sha256": "bfe641c71e4d945992bdb2d00da35801bebf2692c4853995b1270efc85250435"
+    },
+    "curve.csv": {
+      "path": "C:\\repositorio\\fuzzy-context-harness\\artifacts\\reranker\\curve.csv",
+      "sha256": "84bc11c9ca8f7f8fe5b63f6b377c86affb3386b8cd6b91f21e6ad8664e64ea9c"
+    }
+  },
+  "checkpoint_repairs": {
+    "scores": [],
+    "curve": []
+  },
+  "cross_encoder_tokenizer_class": "transformers.models.bert.tokenization_bert_fast.BertTokenizerFast",
+  "elapsed_seconds_this_attempt": 1342.259
+}

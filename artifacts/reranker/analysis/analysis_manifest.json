@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "state": "completed",
+  "started_at_utc": "2026-09-23T11:26:23.897802+00:00",
+  "ended_at_utc": "2026-09-23T11:26:35.964232+00:00",
+  "analysis_commit": "20db9e46919ddb8331c05175da3dccff5c8cdb23",
+  "environment_at_start": {
+    "python": "3.11.13 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:03:15) [MSC v.1929 64 bit (AMD64)]",
+    "numpy": "2.2.6"
+  },
+  "bootstrap": {
+    "replicates": 10000
+  },
+  "inputs": {
+    "run_dir": "C:\\repositorio\\fuzzy-context-harness\\artifacts\\reranker"
+  },
+  "elapsed_seconds": 12.066,
+  "run_input_sha256": {
+    "manifest.json": "c9c645be3c26c0bf3f1bc14e0408b4ba2bc259264fa3898d146801be60cad208",
+    "reranker_scores.csv": "bfe641c71e4d945992bdb2d00da35801bebf2692c4853995b1270efc85250435",
+    "curve.csv": "84bc11c9ca8f7f8fe5b63f6b377c86affb3386b8cd6b91f21e6ad8664e64ea9c"
+  },
+  "text_hash_method": "sha256_crlf_to_lf",
+  "normative_document_sha256": {
+    "docs/reviews/stats_item12_plano_pre_run_2026-09-22.md": "a5c8c85673312759908ef4e108432e26f4ae7a782dce607d7e536a05b23353df",
+    "docs/preregistro/item12_reranker_cross_encoder.md": "90a92dfda5922c9f07e7deb6695ad2ecfaea455afc3221147ea066922bce3cf1",
+    "docs/preregistro/item12_decisoes_implementacao_pre_run_2026-09-22.md": "470c09d4ad9910de9b3c3e0fd13b4734244458c6365d6e7521f9e0a7687033ce"
+  },
+  "code_sha256": {
+    "analyze_item12_reranker.py": "9e4b629243355d99572db2afc15998448968cf7e98fab35a9b87bcb825c16953",
+    "src/fuzzy_context/experiments/reranker_analysis.py": "6d257221ee96e3e5cc4f1c13f3c911f8de3120cdf0cb2b263cf7da3e9b1d8f11"
+  },
+  "run_commit": "20db9e46919ddb8331c05175da3dccff5c8cdb23",
+  "metric": "gold-paragraph recall; not task accuracy"
+}

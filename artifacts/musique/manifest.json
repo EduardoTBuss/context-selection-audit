@@ -1,0 +1,140 @@
+{
+  "source": {
+    "repository": "dgslibisey/MuSiQue",
+    "split": "validation",
+    "revision_requested": null,
+    "dataset_fingerprint": "838f85f0ba2b6dcd"
+  },
+  "limit": 50,
+  "n_records": 50,
+  "n_feature_rows": 4000,
+  "feature_table": {
+    "columns": [
+      "dataset_id",
+      "split",
+      "question_id",
+      "chunk_id",
+      "budget_tokens",
+      "relevance",
+      "reliability",
+      "recency",
+      "redundancy",
+      "token_cost",
+      "token_count",
+      "is_gold"
+    ],
+    "target": "is_gold",
+    "grouping_key": "question_id",
+    "budgets_tokens": [
+      256,
+      512,
+      1024,
+      2048
+    ],
+    "rows_per_chunk": 4,
+    "features": [
+      {
+        "name": "relevance",
+        "inventory_id": 1,
+        "tier": "core",
+        "justification": "Lexical query-document match (Okapi BM25), min-max scaled within the pool so the rules read it as a degree rather than a raw retrieval score. Exists in any dataset and is the single signal every baseline shares, which makes it the reference axis for feature-parity controls.",
+        "source_datasets": [
+          "hotpotqa",
+          "musique",
+          "rgb"
+        ],
+        "constant_on": {},
+        "requires_extras": [],
+        "budget_dependent": false
+      },
+      {
+        "name": "reliability",
+        "inventory_id": 4,
+        "tier": "core",
+        "justification": "Graded provenance trust. RGB (Chen et al., AAAI 2024) labels documents as noisy, counterfactual or outdated, which is external, peer-reviewed and citable rather than fabricated. It is the axis no state-of-the-art context selector models, so it is the differentiator and not decoration.",
+        "source_datasets": [
+          "rgb"
+        ],
+        "constant_on": {
+          "hotpotqa": "constant 0.5 - the source carries no provenance annotation",
+          "musique": "constant 0.5 - the source carries no provenance annotation"
+        },
+        "requires_extras": [],
+        "budget_dependent": false
+      },
+      {
+        "name": "recency",
+        "inventory_id": 5,
+        "tier": "core",
+        "justification": "How fresh the evidence is. LongMemEval aligns evidence per session across long dialogues and is the only chosen dataset with a real temporal axis; it enters in P2. Declared constant everywhere else rather than invented.",
+        "source_datasets": [
+          "longmemeval"
+        ],
+        "constant_on": {
+          "hotpotqa": "constant 0.5 - the corpus has no temporal axis",
+          "musique": "constant 0.5 - the corpus has no temporal axis"
+        },
+        "requires_extras": [],
+        "budget_dependent": false
+      },
+      {
+        "name": "redundancy",
+        "inventory_id": 2,
+        "tier": "core",
+        "justification": "How much a candidate repeats the rest of the pool, as maximum pairwise lexical Jaccard. Duplicated content spends budget without adding evidence. Declared limitation (section 38.5): this is the STATIC approximation; the adaptive selector overrides it with redundancy against what it has already admitted, so the exported table and the live selector differ on this feature by design.",
+        "source_datasets": [
+          "hotpotqa",
+          "musique",
+          "rgb"
+        ],
+        "constant_on": {},
+        "requires_extras": [],
+        "budget_dependent": false
+      },
+      {
+        "name": "token_cost",
+        "inventory_id": 3,
+        "tier": "core",
+        "justification": "The candidate's share of the token budget, from the tokenizer of the downstream model. It is what makes selection a constrained problem rather than a ranking problem, and it is budget-relative, so the same chunk has a different cost under a 256-token and a 1024-token budget.",
+        "source_datasets": [
+          "hotpotqa",
+          "musique",
+          "rgb"
+        ],
+        "constant_on": {},
+        "requires_extras": [],
+        "budget_dependent": true
+      }
+    ],
+    "contract": "X is the exact vector the P1 selector reads at the given budget_tokens. Budget-dependent features are recomputed per budget.",
+    "declared_divergences": [
+      "redundancy is the static pool approximation (section 38.5); the adaptive selector overrides it with redundancy against already-admitted chunks (section 43)"
+    ],
+    "limits": [
+      "is_gold is a paragraph-level evidence label, NOT task accuracy",
+      "a question never straddles splits (section 38.6); group by question_id"
+    ]
+  },
+  "artifacts": {
+    "musique_exploration.json": {
+      "sha256": "ebc6b13a3ec53fc93935ac438e393a8ed6d9c5c95798e7deeb6e2ea251b89601"
+    },
+    "musique_features.csv": {
+      "sha256": "da62816befc78d8f4f1a09b48a3c54d7e450d9c311298909c47e7a536806c6b6"
+    }
+  },
+  "environment": {
+    "timestamp_utc": "2026-09-19T20:48:58.646638+00:00",
+    "python": "3.11.13 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:03:15) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "packages": {
+      "datasets": "4.5.0",
+      "transformers": "4.57.1",
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "torch": "2.7.1"
+    },
+    "git_commit": "51119350916fc844f532d1cb2273693850a76f75",
+    "git_dirty": true
+  }
+}

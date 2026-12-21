@@ -1,0 +1,81 @@
+{
+  "schema_version": 2,
+  "execution_mode": "standard",
+  "state": "completed",
+  "started_at_utc": "2026-09-23T00:45:54.346633+00:00",
+  "ended_at_utc": "2026-09-23T00:46:24.145750+00:00",
+  "exit_code": 0,
+  "environment_at_start": {
+    "python": "3.11.13 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:03:15) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "numpy": "2.2.6"
+  },
+  "command": {
+    "argv": [
+      "C:\\Users\\eduar\\miniconda3\\envs\\main\\python.exe",
+      "C:\\repositorio\\fuzzy-context-harness\\scripts\\analyze_data_efficiency.py",
+      "--out",
+      "artifacts\\data_efficiency\\analysis"
+    ],
+    "args": {
+      "curve": "artifacts\\data_efficiency\\curve.csv",
+      "manifest": "artifacts\\data_efficiency\\manifest.json",
+      "oracle": "artifacts\\data_efficiency\\oracle_ceiling.json",
+      "out": "artifacts\\data_efficiency\\analysis",
+      "bootstrap_replicates": 10000,
+      "allow_nonstandard": false
+    }
+  },
+  "inputs": {
+    "curve": "C:\\repositorio\\fuzzy-context-harness\\artifacts\\data_efficiency\\curve.csv",
+    "manifest": "C:\\repositorio\\fuzzy-context-harness\\artifacts\\data_efficiency\\manifest.json",
+    "oracle": "C:\\repositorio\\fuzzy-context-harness\\artifacts\\data_efficiency\\oracle_ceiling.json"
+  },
+  "bootstrap": {
+    "replicates": 10000,
+    "seed": 20260919
+  },
+  "normative_precedence": [
+    "docs/reviews/stats_item11_adendo_execucao_pre_analise_2026-09-20.md",
+    "docs/reviews/stats_item11_adendo_pre_run_2026-09-20.md",
+    "docs/reviews/stats_item11_plano_2026-09-19.md"
+  ],
+  "statistical_document_sha256": {
+    "docs/reviews/stats_item11_plano_2026-09-19.md": "451d68c42930ba336440239780407b71c0f4d02689c3052ff49e4bb77c52320e",
+    "docs/reviews/stats_item11_adendo_pre_run_2026-09-20.md": "1af034d20d7dd3ff83fc485e801cea9af65b20949eb37fe5b0b617153f0890d3",
+    "docs/reviews/stats_item11_adendo_execucao_pre_analise_2026-09-20.md": "dc239c61bb7477c838f186cddacc5ea1103c0eab8745b378115a07e005b005e2"
+  },
+  "postprocessor": {
+    "git_commit": "a517537f477900f9d6f26669728f332b0964709e",
+    "code_sha256": "ba6cd38bb770e3c00c1ebdce941f74090f347b9fec8224c6d798f610b755d004"
+  },
+  "runner_provenance": {
+    "timestamp_utc": "2026-09-20T20:17:48.448689+00:00",
+    "python": "3.11.13 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:03:15) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "packages": {
+      "datasets": "4.5.0",
+      "transformers": "4.57.1",
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "torch": "2.7.1"
+    },
+    "git_commit": "fa2d317b3041a54b372ffe60177d3f31638958df",
+    "git_dirty": false,
+    "captured": "at run start, before any measurement",
+    "scikit_learn": "1.7.0"
+  },
+  "input_sha256": {
+    "curve.csv": "ab9aa1c69dfe8ae8d06a2eeb99db3d5d22bf2d8923ffcb3933708778e559148b",
+    "manifest.json": "fc5a2b79831897d0bc1361c20a46c115e6959d8dc6182e36836aa9f9fe9b83bb",
+    "oracle_ceiling.json": "e7a6eb38ff664bc5a33fc1abc0a3476d21b13511c63d79716ffdc7bc1ac001a8"
+  },
+  "elapsed_seconds": 29.799,
+  "output_sha256": {
+    "hypothesis_tests.csv": "48a0d4c465ef289ab40dc4ef654940f28748f1deb58d8a5e7d88cbab6f3b18c7",
+    "table_resultado_completo.csv": "ee6aae4ca889903c0ae8c66bda946997eb00c131a50f546e928402adf96771e0",
+    "summary.json": "3cf828557c7add69e0818eab4bcdc6215e3ca053f12f99f328108d819a85bda9",
+    "n_star_distribution.csv": "c7f6afef8a7bed78f2bb2c3e78ee526799aeeef2f8d6bed92736854e7de5c268",
+    "validation_report.json": "5d14961caffc346ac90fdd268122407d8d541d49d20f8e2d54b844e159d372d4"
+  }
+}

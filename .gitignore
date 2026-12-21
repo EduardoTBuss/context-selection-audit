@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.hypothesis/
+.venv/
+*.egg-info/
+build/
+dist/
+
+# Dataset text is never redistributed; the feature caches contain it.
+data/raw/*
+!data/raw/.gitkeep
+artifacts/cache/*.csv
+
+# Raw per-question results are versioned as .csv.xz; reproduce/verify.py unpacks them.
+artifacts/data_efficiency/curve.csv
+artifacts/reranker/curve.csv
+artifacts/reranker/reranker_scores.csv
+artifacts/musique_transfer/curve.csv
+artifacts/musique_transfer/reranker_scores.csv
+artifacts/confound/reference_arms.csv
+artifacts/confound/series_a_rule_count.csv
+artifacts/confound/series_b_feature_set.csv
+artifacts/confound/analysis/paper_snippet.tex
+*.part
+runs/
+figures/fig[2-5]*

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the paper."
+title: "context-selection-audit"
+type: software
+license: MIT
+authors: &authors
+  - {family-names: Buss, given-names: Eduardo Timm}
+  - {family-names: Ribeiro, given-names: Diogo Pereira}
+  - {family-names: Dias, given-names: Marcelo Da Silva}
+  - {family-names: Buss, given-names: Juliano Strelow}
+  - {family-names: Santos, given-names: Helida Salles}
+  - {family-names: Reiser, given-names: Renata Hax Sander}
+preferred-citation:
+  type: conference-paper
+  title: "Where Is Evidence Lost Under a Token Budget? A Preregistered Audit of Context Selection for Retrieval-Augmented Generation"
+  authors: *authors
+  collection-title: "Proceedings of the 19th International Conference on Agents and Artificial Intelligence (ICAART 2027)"
+  year: 2027
+  status: in-press

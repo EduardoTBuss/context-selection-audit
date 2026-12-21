@@ -1,0 +1,101 @@
+{
+  "project": "fuzzy-context-harness",
+  "experiment": "preregistered_hotpotqa_fuzzy_topk_tie_replication",
+  "preregistration": "docs/preregistro/item2_replicacao_empate.md",
+  "git": {
+    "commit": "3968eb4ac11eb9caf8e1e9ef5ff885268a079ec9",
+    "branch": "main",
+    "dirty_worktree_at_manifest_time": true
+  },
+  "execution": {
+    "command_argv": [
+      "C:\\Users\\eduar\\miniconda3\\envs\\main\\python.exe",
+      "scripts/replicate_tie.py",
+      "--limit",
+      "0",
+      "--suffix",
+      "_full"
+    ],
+    "command_display": "C:\\Users\\eduar\\miniconda3\\envs\\main\\python.exe scripts/replicate_tie.py --limit 0 --suffix _full",
+    "working_directory": "C:\\repositorio\\fuzzy-context-harness",
+    "started_utc": "2026-09-19T19:14:18.704590+00:00",
+    "ended_utc": "2026-09-19T19:17:34.124934+00:00",
+    "elapsed_seconds": 195.4972293000319,
+    "exit_status": 0,
+    "timeout_policy": "no per-trial timeout; full split only if the 1000-question run is under 600 seconds"
+  },
+  "environment": {
+    "platform": "Windows-10-10.0.26200-SP0",
+    "architecture": "AMD64",
+    "python": "3.11.13",
+    "packages": {
+      "datasets": "4.5.0",
+      "transformers": "4.57.1",
+      "scipy": "1.15.3",
+      "numpy": "2.2.6"
+    },
+    "network": "disabled; HuggingFace dataset and tokenizer loaded from local cache",
+    "gpu": "not used"
+  },
+  "dataset": {
+    "id": "hotpotqa/hotpot_qa",
+    "configuration": "distractor",
+    "split": "validation",
+    "granularity": "paragraph",
+    "ordering": "deterministic source split order",
+    "preprocessing": "src/fuzzy_context/data/hotpotqa.py build_record",
+    "dataset_hash": null,
+    "dataset_hash_note": "not exposed by the cached datasets API used in this run",
+    "questions_consumed": 7405,
+    "source_rows_examined": 7405,
+    "rows_discarded": 0,
+    "discard_reasons": {}
+  },
+  "tokenizer": {
+    "id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "add_special_tokens": false
+  },
+  "matrix": {
+    "selectors": [
+      "topk_relevance",
+      "fuzzy_20rules"
+    ],
+    "budgets_tokens": [
+      256,
+      512,
+      1024,
+      2048
+    ],
+    "questions": 7405,
+    "planned_rows": 59240,
+    "completed_rows": 59240,
+    "missing_combinations": 0,
+    "repetitions": 1
+  },
+  "statistics": {
+    "unit": "question",
+    "primary_effect": "mean paired gold-paragraph recall difference (fuzzy minus top-k)",
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 20260919,
+    "confidence_level": 0.95,
+    "secondary_effect": "Cohen dz on paired differences",
+    "test": "paired Wilcoxon signed-rank with Holm correction over four budgets"
+  },
+  "outputs": {
+    "artifacts\\replication\\tie_per_question_full.csv": {
+      "sha256": "f172a0e4ad307e1a8f89d87321be66bf86ee22860c921baf3a9e88fdf77c9702",
+      "kind": "raw"
+    },
+    "artifacts\\replication\\tie_summary_full.json": {
+      "sha256": "689bd65de5247cb845395a78508e435ad8e385aefe543c054f78ad61a8d62fd6",
+      "kind": "summary"
+    }
+  },
+  "known_limitations": [
+    "single execution is one observation, not proof of reproducibility",
+    "gold-paragraph recall is not task accuracy",
+    "comparison with top-k alone does not identify a specifically fuzzy effect",
+    "HotpotQA has declared-constant reliability and recency signals"
+  ],
+  "failed_or_missing_trials": []
+}

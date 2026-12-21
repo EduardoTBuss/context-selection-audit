@@ -1,0 +1,23 @@
+{
+  "valid": true,
+  "checks": [
+    "runner manifest completed",
+    "curve.csv SHA-256 matches runner manifest",
+    "oracle_ceiling.json SHA-256 matches runner manifest",
+    "runner provenance validated independently of analysis HEAD",
+    "analysis plan and pre-run addendum hashes match",
+    "cache/code/census/matrix/count provenance present",
+    "exact arm identities and frozen GBM A1 fields validated",
+    "standard matrix is exactly 308 x 3689 = 1,136,212 rows",
+    "unique complete key for every declared group/question pair",
+    "finite recall in [0,1] and selected_tokens within budget",
+    "identical question set in every group",
+    "logistic_n=0 equals gbm_n=0 pointwise",
+    "oracle ceiling is never below another arm"
+  ],
+  "observed": {
+    "groups": 308,
+    "questions_per_group": 3689,
+    "rows": 1136212
+  }
+}

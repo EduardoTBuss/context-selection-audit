@@ -1,0 +1,3982 @@
+{
+  "n_cells": 102,
+  "cells": [
+    {
+      "cell_id": "A:k00:d00",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 0,
+      "draw_index": 0,
+      "n_rules": 9,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09"
+      ],
+      "modifier_ids": [],
+      "exhaustive": true
+    },
+    {
+      "cell_id": "A:k01:d00",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 1,
+      "draw_index": 0,
+      "n_rules": 10,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R15"
+      ],
+      "modifier_ids": [
+        "R15"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k01:d01",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 1,
+      "draw_index": 1,
+      "n_rules": 10,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R14"
+      ],
+      "modifier_ids": [
+        "R14"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k01:d02",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 1,
+      "draw_index": 2,
+      "n_rules": 10,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R12"
+      ],
+      "modifier_ids": [
+        "R12"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k01:d03",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 1,
+      "draw_index": 3,
+      "n_rules": 10,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k01:d04",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 1,
+      "draw_index": 4,
+      "n_rules": 10,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R13"
+      ],
+      "modifier_ids": [
+        "R13"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k01:d05",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 1,
+      "draw_index": 5,
+      "n_rules": 10,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R18"
+      ],
+      "modifier_ids": [
+        "R18"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k01:d06",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 1,
+      "draw_index": 6,
+      "n_rules": 10,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R16"
+      ],
+      "modifier_ids": [
+        "R16"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k01:d07",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 1,
+      "draw_index": 7,
+      "n_rules": 10,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R17"
+      ],
+      "modifier_ids": [
+        "R17"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k01:d08",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 1,
+      "draw_index": 8,
+      "n_rules": 10,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10"
+      ],
+      "modifier_ids": [
+        "R10"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k01:d09",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 1,
+      "draw_index": 9,
+      "n_rules": 10,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R11"
+      ],
+      "modifier_ids": [
+        "R11"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k02:d00",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 2,
+      "draw_index": 0,
+      "n_rules": 11,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R15",
+        "R16"
+      ],
+      "modifier_ids": [
+        "R15",
+        "R16"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k02:d01",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 2,
+      "draw_index": 1,
+      "n_rules": 11,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R11",
+        "R19"
+      ],
+      "modifier_ids": [
+        "R11",
+        "R19"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k02:d02",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 2,
+      "draw_index": 2,
+      "n_rules": 11,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R18"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R18"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k02:d03",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 2,
+      "draw_index": 3,
+      "n_rules": 11,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R12",
+        "R13"
+      ],
+      "modifier_ids": [
+        "R12",
+        "R13"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k02:d04",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 2,
+      "draw_index": 4,
+      "n_rules": 11,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R17"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R17"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k02:d05",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 2,
+      "draw_index": 5,
+      "n_rules": 11,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R13",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k02:d06",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 2,
+      "draw_index": 6,
+      "n_rules": 11,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R14",
+        "R19"
+      ],
+      "modifier_ids": [
+        "R14",
+        "R19"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k02:d07",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 2,
+      "draw_index": 7,
+      "n_rules": 11,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R11",
+        "R17"
+      ],
+      "modifier_ids": [
+        "R11",
+        "R17"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k02:d08",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 2,
+      "draw_index": 8,
+      "n_rules": 11,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R19"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R19"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k02:d09",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 2,
+      "draw_index": 9,
+      "n_rules": 11,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k03:d00",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 3,
+      "draw_index": 0,
+      "n_rules": 12,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R15",
+        "R17"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R15",
+        "R17"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k03:d01",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 3,
+      "draw_index": 1,
+      "n_rules": 12,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R14",
+        "R16",
+        "R19"
+      ],
+      "modifier_ids": [
+        "R14",
+        "R16",
+        "R19"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k03:d02",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 3,
+      "draw_index": 2,
+      "n_rules": 12,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R14",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R14",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k03:d03",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 3,
+      "draw_index": 3,
+      "n_rules": 12,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R14",
+        "R17",
+        "R19"
+      ],
+      "modifier_ids": [
+        "R14",
+        "R17",
+        "R19"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k03:d04",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 3,
+      "draw_index": 4,
+      "n_rules": 12,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R12",
+        "R16",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R12",
+        "R16",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k03:d05",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 3,
+      "draw_index": 5,
+      "n_rules": 12,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R14",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R13",
+        "R14",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k03:d06",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 3,
+      "draw_index": 6,
+      "n_rules": 12,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R15",
+        "R17",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R15",
+        "R17",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k03:d07",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 3,
+      "draw_index": 7,
+      "n_rules": 12,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R12",
+        "R13",
+        "R17"
+      ],
+      "modifier_ids": [
+        "R12",
+        "R13",
+        "R17"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k03:d08",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 3,
+      "draw_index": 8,
+      "n_rules": 12,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R17",
+        "R18",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R17",
+        "R18",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k03:d09",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 3,
+      "draw_index": 9,
+      "n_rules": 12,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R18"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R18"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k04:d00",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 4,
+      "draw_index": 0,
+      "n_rules": 13,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R13",
+        "R14"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R13",
+        "R14"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k04:d01",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 4,
+      "draw_index": 1,
+      "n_rules": 13,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R16",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R16",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k04:d02",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 4,
+      "draw_index": 2,
+      "n_rules": 13,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R12",
+        "R16",
+        "R18"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R12",
+        "R16",
+        "R18"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k04:d03",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 4,
+      "draw_index": 3,
+      "n_rules": 13,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R11",
+        "R13",
+        "R16",
+        "R17"
+      ],
+      "modifier_ids": [
+        "R11",
+        "R13",
+        "R16",
+        "R17"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k04:d04",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 4,
+      "draw_index": 4,
+      "n_rules": 13,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R13",
+        "R15",
+        "R19"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R13",
+        "R15",
+        "R19"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k04:d05",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 4,
+      "draw_index": 5,
+      "n_rules": 13,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R17",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R17",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k04:d06",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 4,
+      "draw_index": 6,
+      "n_rules": 13,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R13",
+        "R18",
+        "R19"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R13",
+        "R18",
+        "R19"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k04:d07",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 4,
+      "draw_index": 7,
+      "n_rules": 13,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R11",
+        "R12",
+        "R13",
+        "R14"
+      ],
+      "modifier_ids": [
+        "R11",
+        "R12",
+        "R13",
+        "R14"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k04:d08",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 4,
+      "draw_index": 8,
+      "n_rules": 13,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k04:d09",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 4,
+      "draw_index": 9,
+      "n_rules": 13,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R13",
+        "R14",
+        "R15",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R13",
+        "R14",
+        "R15",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k05:d00",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 5,
+      "draw_index": 0,
+      "n_rules": 14,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R11",
+        "R13",
+        "R15",
+        "R18",
+        "R19"
+      ],
+      "modifier_ids": [
+        "R11",
+        "R13",
+        "R15",
+        "R18",
+        "R19"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k05:d01",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 5,
+      "draw_index": 1,
+      "n_rules": 14,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R13",
+        "R15",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R13",
+        "R15",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k05:d02",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 5,
+      "draw_index": 2,
+      "n_rules": 14,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R12",
+        "R13",
+        "R15",
+        "R17"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R12",
+        "R13",
+        "R15",
+        "R17"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k05:d03",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 5,
+      "draw_index": 3,
+      "n_rules": 14,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R12",
+        "R13",
+        "R15",
+        "R19"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R12",
+        "R13",
+        "R15",
+        "R19"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k05:d04",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 5,
+      "draw_index": 4,
+      "n_rules": 14,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R13",
+        "R16",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R13",
+        "R16",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k05:d05",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 5,
+      "draw_index": 5,
+      "n_rules": 14,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R11",
+        "R13",
+        "R16",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R11",
+        "R13",
+        "R16",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k05:d06",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 5,
+      "draw_index": 6,
+      "n_rules": 14,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R12",
+        "R15",
+        "R17",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R12",
+        "R15",
+        "R17",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k05:d07",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 5,
+      "draw_index": 7,
+      "n_rules": 14,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R15",
+        "R16"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R12",
+        "R15",
+        "R16"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k05:d08",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 5,
+      "draw_index": 8,
+      "n_rules": 14,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R17"
+      ],
+      "modifier_ids": [
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R17"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k05:d09",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 5,
+      "draw_index": 9,
+      "n_rules": 14,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R12",
+        "R13",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R12",
+        "R13",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k06:d00",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 6,
+      "draw_index": 0,
+      "n_rules": 15,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R12",
+        "R13",
+        "R15",
+        "R16",
+        "R17",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R12",
+        "R13",
+        "R15",
+        "R16",
+        "R17",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k06:d01",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 6,
+      "draw_index": 1,
+      "n_rules": 15,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R18",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R18",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k06:d02",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 6,
+      "draw_index": 2,
+      "n_rules": 15,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R15",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R15",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k06:d03",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 6,
+      "draw_index": 3,
+      "n_rules": 15,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R17",
+        "R19"
+      ],
+      "modifier_ids": [
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R17",
+        "R19"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k06:d04",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 6,
+      "draw_index": 4,
+      "n_rules": 15,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R12",
+        "R14",
+        "R15",
+        "R17",
+        "R18",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R12",
+        "R14",
+        "R15",
+        "R17",
+        "R18",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k06:d05",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 6,
+      "draw_index": 5,
+      "n_rules": 15,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R11",
+        "R13",
+        "R16",
+        "R17",
+        "R18",
+        "R19"
+      ],
+      "modifier_ids": [
+        "R11",
+        "R13",
+        "R16",
+        "R17",
+        "R18",
+        "R19"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k06:d06",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 6,
+      "draw_index": 6,
+      "n_rules": 15,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R11",
+        "R12",
+        "R13",
+        "R16",
+        "R18",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R11",
+        "R12",
+        "R13",
+        "R16",
+        "R18",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k06:d07",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 6,
+      "draw_index": 7,
+      "n_rules": 15,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R13",
+        "R15",
+        "R18",
+        "R19"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R13",
+        "R15",
+        "R18",
+        "R19"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k06:d08",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 6,
+      "draw_index": 8,
+      "n_rules": 15,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R12",
+        "R15",
+        "R16",
+        "R17",
+        "R18"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R12",
+        "R15",
+        "R16",
+        "R17",
+        "R18"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k06:d09",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 6,
+      "draw_index": 9,
+      "n_rules": 15,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k07:d00",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 7,
+      "draw_index": 0,
+      "n_rules": 16,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R11",
+        "R12",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R11",
+        "R12",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k07:d01",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 7,
+      "draw_index": 1,
+      "n_rules": 16,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R15",
+        "R16",
+        "R17",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R15",
+        "R16",
+        "R17",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k07:d02",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 7,
+      "draw_index": 2,
+      "n_rules": 16,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R17",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R17",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k07:d03",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 7,
+      "draw_index": 3,
+      "n_rules": 16,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R12",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R12",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k07:d04",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 7,
+      "draw_index": 4,
+      "n_rules": 16,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k07:d05",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 7,
+      "draw_index": 5,
+      "n_rules": 16,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k07:d06",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 7,
+      "draw_index": 6,
+      "n_rules": 16,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R11",
+        "R13",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19"
+      ],
+      "modifier_ids": [
+        "R11",
+        "R13",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k07:d07",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 7,
+      "draw_index": 7,
+      "n_rules": 16,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R16",
+        "R18",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R16",
+        "R18",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k07:d08",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 7,
+      "draw_index": 8,
+      "n_rules": 16,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R13",
+        "R15",
+        "R16",
+        "R17",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R13",
+        "R15",
+        "R16",
+        "R17",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k07:d09",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 7,
+      "draw_index": 9,
+      "n_rules": 16,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R16",
+        "R18",
+        "R19"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R16",
+        "R18",
+        "R19"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k08:d00",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 8,
+      "draw_index": 0,
+      "n_rules": 17,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R12",
+        "R13",
+        "R14",
+        "R16",
+        "R17",
+        "R18",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R12",
+        "R13",
+        "R14",
+        "R16",
+        "R17",
+        "R18",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k08:d01",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 8,
+      "draw_index": 1,
+      "n_rules": 17,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k08:d02",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 8,
+      "draw_index": 2,
+      "n_rules": 17,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R15",
+        "R17",
+        "R18",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R15",
+        "R17",
+        "R18",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k08:d03",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 8,
+      "draw_index": 3,
+      "n_rules": 17,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R18",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R18",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k08:d04",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 8,
+      "draw_index": 4,
+      "n_rules": 17,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R15",
+        "R17",
+        "R18",
+        "R19"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R15",
+        "R17",
+        "R18",
+        "R19"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k08:d05",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 8,
+      "draw_index": 5,
+      "n_rules": 17,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R16",
+        "R17",
+        "R18",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R16",
+        "R17",
+        "R18",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k08:d06",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 8,
+      "draw_index": 6,
+      "n_rules": 17,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R16",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R16",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k08:d07",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 8,
+      "draw_index": 7,
+      "n_rules": 17,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R14",
+        "R15",
+        "R16",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R14",
+        "R15",
+        "R16",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k08:d08",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 8,
+      "draw_index": 8,
+      "n_rules": 17,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R15",
+        "R16",
+        "R17",
+        "R18"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R15",
+        "R16",
+        "R17",
+        "R18"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k08:d09",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 8,
+      "draw_index": 9,
+      "n_rules": 17,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R11",
+        "R12",
+        "R13",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19"
+      ],
+      "modifier_ids": [
+        "R11",
+        "R12",
+        "R13",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k09:d00",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 9,
+      "draw_index": 0,
+      "n_rules": 18,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R18",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R18",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k09:d01",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 9,
+      "draw_index": 1,
+      "n_rules": 18,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R17",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R17",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k09:d02",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 9,
+      "draw_index": 2,
+      "n_rules": 18,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R11",
+        "R12",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R11",
+        "R12",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k09:d03",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 9,
+      "draw_index": 3,
+      "n_rules": 18,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k09:d04",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 9,
+      "draw_index": 4,
+      "n_rules": 18,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k09:d05",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 9,
+      "draw_index": 5,
+      "n_rules": 18,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R17",
+        "R18",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R17",
+        "R18",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k09:d06",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 9,
+      "draw_index": 6,
+      "n_rules": 18,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k09:d07",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 9,
+      "draw_index": 7,
+      "n_rules": 18,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R19"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R19"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k09:d08",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 9,
+      "draw_index": 8,
+      "n_rules": 18,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k09:d09",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 9,
+      "draw_index": 9,
+      "n_rules": 18,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R13",
+        "R14",
+        "R15",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R13",
+        "R14",
+        "R15",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k10:d00",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 10,
+      "draw_index": 0,
+      "n_rules": 19,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k10:d01",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 10,
+      "draw_index": 1,
+      "n_rules": 19,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k10:d02",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 10,
+      "draw_index": 2,
+      "n_rules": 19,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k10:d03",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 10,
+      "draw_index": 3,
+      "n_rules": 19,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R12",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k10:d04",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 10,
+      "draw_index": 4,
+      "n_rules": 19,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k10:d05",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 10,
+      "draw_index": 5,
+      "n_rules": 19,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k10:d06",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 10,
+      "draw_index": 6,
+      "n_rules": 19,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k10:d07",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 10,
+      "draw_index": 7,
+      "n_rules": 19,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k10:d08",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 10,
+      "draw_index": 8,
+      "n_rules": 19,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k10:d09",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 10,
+      "draw_index": 9,
+      "n_rules": 19,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": false
+    },
+    {
+      "cell_id": "A:k11:d00",
+      "series": "A",
+      "features": [
+        "relevance",
+        "reliability",
+        "recency",
+        "redundancy",
+        "token_cost"
+      ],
+      "n_modifiers": 11,
+      "draw_index": 0,
+      "n_rules": 20,
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "modifier_ids": [
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "exhaustive": true
+    }
+  ]
+}

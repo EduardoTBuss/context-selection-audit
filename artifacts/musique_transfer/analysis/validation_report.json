@@ -1,0 +1,270 @@
+{
+  "status": "completed",
+  "valid": true,
+  "failure_reasons": [],
+  "observed": {
+    "curve_rows": 104148,
+    "n_questions": 2367,
+    "expected_curve_rows": 104148
+  },
+  "gates": {
+    "G1": {
+      "gate": "G1_oracle_dominance",
+      "passed": true,
+      "tolerance": 1e-09,
+      "violations": 0,
+      "examples": []
+    },
+    "T6": {
+      "gate": "T6_theorem_dead_set",
+      "passed": true,
+      "theorem_dead_set": [
+        "R01",
+        "R03",
+        "R04",
+        "R06",
+        "R07",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "declared_theorem_dead_set": [
+        "R01",
+        "R03",
+        "R04",
+        "R06",
+        "R07",
+        "R09",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R20"
+      ],
+      "theorem_dead_set_zero_everywhere": true,
+      "theorem_dead_set_matches_hotpotqa": true,
+      "dead_set_firings": [],
+      "dead_set_firing_cells": 0,
+      "rules_outside_theorem_set_descriptive": {
+        "R02": {
+          "product": {
+            "256": {
+              "firings": 113277,
+              "events": 155246,
+              "proportion": 0.7296613117246177
+            },
+            "512": {
+              "firings": 173821,
+              "events": 227593,
+              "proportion": 0.763736143027246
+            },
+            "1024": {
+              "firings": 283620,
+              "events": 348525,
+              "proportion": 0.8137723262319776
+            },
+            "2048": {
+              "firings": 406749,
+              "events": 474452,
+              "proportion": 0.8573027408462816
+            }
+          },
+          "minimum": {
+            "256": {
+              "firings": 113277,
+              "events": 155246,
+              "proportion": 0.7296613117246177
+            },
+            "512": {
+              "firings": 173821,
+              "events": 227593,
+              "proportion": 0.763736143027246
+            },
+            "1024": {
+              "firings": 283637,
+              "events": 348548,
+              "proportion": 0.8137674007597232
+            },
+            "2048": {
+              "firings": 406749,
+              "events": 474452,
+              "proportion": 0.8573027408462816
+            }
+          }
+        },
+        "R05": {
+          "product": {
+            "256": {
+              "firings": 73101,
+              "events": 155246,
+              "proportion": 0.4708720353503472
+            },
+            "512": {
+              "firings": 106003,
+              "events": 227593,
+              "proportion": 0.46575685543931494
+            },
+            "1024": {
+              "firings": 150753,
+              "events": 348525,
+              "proportion": 0.4325457284269421
+            },
+            "2048": {
+              "firings": 176114,
+              "events": 474452,
+              "proportion": 0.3711945570890206
+            }
+          },
+          "minimum": {
+            "256": {
+              "firings": 73101,
+              "events": 155246,
+              "proportion": 0.4708720353503472
+            },
+            "512": {
+              "firings": 106003,
+              "events": 227593,
+              "proportion": 0.46575685543931494
+            },
+            "1024": {
+              "firings": 150767,
+              "events": 348548,
+              "proportion": 0.43255735221547675
+            },
+            "2048": {
+              "firings": 176114,
+              "events": 474452,
+              "proportion": 0.3711945570890206
+            }
+          }
+        },
+        "R08": {
+          "product": {
+            "256": {
+              "firings": 28077,
+              "events": 155246,
+              "proportion": 0.18085490125349446
+            },
+            "512": {
+              "firings": 33823,
+              "events": 227593,
+              "proportion": 0.1486117762848594
+            },
+            "1024": {
+              "firings": 37831,
+              "events": 348525,
+              "proportion": 0.10854601535040528
+            },
+            "2048": {
+              "firings": 38298,
+              "events": 474452,
+              "proportion": 0.08072049438088574
+            }
+          },
+          "minimum": {
+            "256": {
+              "firings": 28077,
+              "events": 155246,
+              "proportion": 0.18085490125349446
+            },
+            "512": {
+              "firings": 33823,
+              "events": 227593,
+              "proportion": 0.1486117762848594
+            },
+            "1024": {
+              "firings": 37835,
+              "events": 348548,
+              "proportion": 0.10855032879259098
+            },
+            "2048": {
+              "firings": 38298,
+              "events": 474452,
+              "proportion": 0.08072049438088574
+            }
+          }
+        },
+        "R15": {
+          "product": {
+            "256": {
+              "firings": 27943,
+              "events": 155246,
+              "proportion": 0.17999175502106335
+            },
+            "512": {
+              "firings": 33541,
+              "events": 227593,
+              "proportion": 0.1473727223596508
+            },
+            "1024": {
+              "firings": 37413,
+              "events": 348525,
+              "proportion": 0.10734667527437056
+            },
+            "2048": {
+              "firings": 37882,
+              "events": 474452,
+              "proportion": 0.079843693355703
+            }
+          },
+          "minimum": {
+            "256": {
+              "firings": 27942,
+              "events": 155246,
+              "proportion": 0.17998531363126907
+            },
+            "512": {
+              "firings": 33541,
+              "events": 227593,
+              "proportion": 0.1473727223596508
+            },
+            "1024": {
+              "firings": 37417,
+              "events": 348548,
+              "proportion": 0.10735106785865935
+            },
+            "2048": {
+              "firings": 37882,
+              "events": 474452,
+              "proportion": 0.079843693355703
+            }
+          }
+        }
+      }
+    },
+    "floor": {
+      "gate": "minimum_evaluated_questions",
+      "passed": true,
+      "n_questions": 2367,
+      "min_eval_questions": 1800
+    }
+  },
+  "checks": [
+    "curve.csv columns, seeds, budgets, in_family, recall in [0,1], selected_tokens <= budget",
+    "identical question_id set in every arm x seed x budget cell",
+    "row count == expected_curve_rows(n_questions declared in the run manifest)",
+    "activation census schema (2 t-norms x 4 budgets x 20 rules)"
+  ],
+  "provenance_checks": [
+    "run manifest status is completed on the test split",
+    "declared n_questions=2367",
+    "curve.csv, activation_census.json, question_hops.csv SHA-256 match the run manifest",
+    "preregistration and statistical plan match the run manifest",
+    "run commit registered: c0abd81a12321e32debce172bd92bb50c8e21037",
+    "theorem_dead_set recorded by the runner",
+    "tracked working tree is clean at analysis time"
+  ]
+}

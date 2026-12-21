@@ -1,0 +1,47 @@
+{
+  "project": "fuzzy-context-harness",
+  "experiment": "item3_feature_ablation_and_rule_census",
+  "preregistration": "docs/preregistro/item3_ablacao_features.md",
+  "metric": "gold paragraph recall per question (NOT task accuracy)",
+  "git": {
+    "commit": "3968eb4ac11eb9caf8e1e9ef5ff885268a079ec9",
+    "branch": "main"
+  },
+  "execution": {
+    "command_display": "C:\\Users\\eduar\\miniconda3\\envs\\main\\python.exe scripts/run_ablation.py --limit 1000",
+    "started_utc": "2026-09-19T19:17:43.650596+00:00",
+    "ended_utc": "2026-09-19T19:20:16.754587+00:00"
+  },
+  "environment": {
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python": "3.11.13"
+  },
+  "dataset": {
+    "id": "hotpotqa/hotpot_qa",
+    "configuration": "distractor",
+    "split": "validation",
+    "questions_consumed": 1000,
+    "ordering": "deterministic split prefix; the same prefix used by scripts/replicate_tie.py",
+    "rows_discarded": 0,
+    "discard_reasons": {}
+  },
+  "tokenizer": {
+    "id": "Qwen/Qwen2.5-0.5B-Instruct"
+  },
+  "ablation": {
+    "method": "pin one feature to a constant so it cannot discriminate",
+    "constant": 0.5,
+    "constant_rationale": "neutral point of the partition: low(.5)=0, medium(.5)=1, high(.5)=0"
+  },
+  "outputs": {
+    "artifacts\\ablation\\rule_activation_census.json": "e68a75c17034b0040e2d99c3b915874b4f175228f72c7eeea9b76ac0c5c6de74",
+    "artifacts\\ablation\\feature_ablation.csv": "40dde94e76fe7cbb6288e217f4b5986f8ed65fe254bc6b690158475aba2fceff",
+    "artifacts\\ablation\\score_saturation.json": "d0b894a4d8df0493106a5fc2923cef984a611069a45f5c5ea738ba5c86cc1bd0"
+  },
+  "limitations": [
+    "gold-paragraph recall is not task accuracy",
+    "single dataset; HotpotQA has declared-constant reliability and recency",
+    "ablation to a constant measures decision influence in THIS dataset, not causal importance elsewhere",
+    "the 20 rules are an implementation proposal, never approved by the coauthor"
+  ]
+}

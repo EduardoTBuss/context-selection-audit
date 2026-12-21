@@ -1,0 +1,216 @@
+{
+  "artefact_kind": "feature cache - NOT an experimental result",
+  "dataset": {
+    "repository": "dgslibisey/MuSiQue",
+    "revision": "c8f4f8c9465fb69d31a8eae894c3fd509c4ca321",
+    "file": "musique_ans_v1.0_dev.jsonl",
+    "file_sha256": "15fa63794d18a94ce12411aca6e2327e65b6e83b0b1490efab3f1962e48abf3b"
+  },
+  "splits_manifest": {
+    "path": "artifacts/musique_eval/manifest.json",
+    "sha256": "532bb2ff8a89c253193d68686cda8c67cbc0e907340a745057d3ec21c0b6c4d8",
+    "digest_sha256": "84f9f00ee0ea2c7051e736bca9284e3976f0eb67952f666d700a97be7e11e0bd"
+  },
+  "environment_at_start": {
+    "timestamp_utc": "2026-09-25T02:54:18.157653+00:00",
+    "python": "3.11.13 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:03:15) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "packages": {
+      "datasets": "4.5.0",
+      "transformers": "4.57.1",
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "torch": "2.7.1"
+    },
+    "git_commit": "7fde09425886b7457db28be9eff0618d54238c39",
+    "git_dirty": true,
+    "captured": "at run start, before any measurement"
+  },
+  "dataset_id": "musique",
+  "cache_path": "artifacts\\cache\\musique_feature_cache.csv",
+  "only_split": "test",
+  "limit": null,
+  "questions_cached": 2367,
+  "skipped_gold_not_in_pool": 0,
+  "skipped_absent_from_split_manifest": 0,
+  "skipped_other_split": 50,
+  "manifest_questions_absent_from_source": 0,
+  "gold_chunks_census": {
+    "2": 1202,
+    "3": 760,
+    "4": 405
+  },
+  "elapsed_seconds": 1035.5,
+  "dense_model": {
+    "dense_model_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "dense_model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "dense_pooling": "mean",
+    "dense_similarity": "cosine",
+    "dense_max_length": "256"
+  },
+  "tokenizer_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "build_budget_tokens": 2048,
+  "cached_features": [
+    "relevance",
+    "redundancy",
+    "reliability",
+    "recency",
+    "position",
+    "dense_score",
+    "question_coverage",
+    "connectivity",
+    "answer_type_match"
+  ],
+  "recomputed_per_budget": [
+    "token_cost"
+  ],
+  "feature_declarations": [
+    {
+      "name": "relevance",
+      "inventory_id": 1,
+      "tier": "core",
+      "justification": "Lexical query-document match (Okapi BM25), min-max scaled within the pool so the rules read it as a degree rather than a raw retrieval score. Exists in any dataset and is the single signal every baseline shares, which makes it the reference axis for feature-parity controls.",
+      "source_datasets": [
+        "hotpotqa",
+        "musique",
+        "rgb"
+      ],
+      "constant_on": {},
+      "requires_extras": [],
+      "budget_dependent": false
+    },
+    {
+      "name": "redundancy",
+      "inventory_id": 2,
+      "tier": "core",
+      "justification": "How much a candidate repeats the rest of the pool, as maximum pairwise lexical Jaccard. Duplicated content spends budget without adding evidence. Declared limitation (section 38.5): this is the STATIC approximation; the adaptive selector overrides it with redundancy against what it has already admitted, so the exported table and the live selector differ on this feature by design.",
+      "source_datasets": [
+        "hotpotqa",
+        "musique",
+        "rgb"
+      ],
+      "constant_on": {},
+      "requires_extras": [],
+      "budget_dependent": false
+    },
+    {
+      "name": "token_cost",
+      "inventory_id": 3,
+      "tier": "core",
+      "justification": "The candidate's share of the token budget, from the tokenizer of the downstream model. It is what makes selection a constrained problem rather than a ranking problem, and it is budget-relative, so the same chunk has a different cost under a 256-token and a 1024-token budget.",
+      "source_datasets": [
+        "hotpotqa",
+        "musique",
+        "rgb"
+      ],
+      "constant_on": {},
+      "requires_extras": [],
+      "budget_dependent": true
+    },
+    {
+      "name": "reliability",
+      "inventory_id": 4,
+      "tier": "core",
+      "justification": "Graded provenance trust. RGB (Chen et al., AAAI 2024) labels documents as noisy, counterfactual or outdated, which is external, peer-reviewed and citable rather than fabricated. It is the axis no state-of-the-art context selector models, so it is the differentiator and not decoration.",
+      "source_datasets": [
+        "rgb"
+      ],
+      "constant_on": {
+        "hotpotqa": "constant 0.5 - the source carries no provenance annotation",
+        "musique": "constant 0.5 - the source carries no provenance annotation"
+      },
+      "requires_extras": [],
+      "budget_dependent": false
+    },
+    {
+      "name": "recency",
+      "inventory_id": 5,
+      "tier": "core",
+      "justification": "How fresh the evidence is. LongMemEval aligns evidence per session across long dialogues and is the only chosen dataset with a real temporal axis; it enters in P2. Declared constant everywhere else rather than invented.",
+      "source_datasets": [
+        "longmemeval"
+      ],
+      "constant_on": {
+        "hotpotqa": "constant 0.5 - the corpus has no temporal axis",
+        "musique": "constant 0.5 - the corpus has no temporal axis"
+      },
+      "requires_extras": [],
+      "budget_dependent": false
+    },
+    {
+      "name": "position",
+      "inventory_id": 6,
+      "tier": "extended",
+      "justification": "Normalised index of the candidate in the pool. 'Lost in the Middle' (Liu et al., TACL 2024) is the canonical evidence that WHERE evidence sits changes whether a model uses it, and this project already needs a position control: item 3 measured that 36.4% of questions were decided by a top-score tie broken on pool order. Kept RAW rather than U-shaped so the rule base interprets the shape instead of the feature asserting it. Declared risk: pool order is a property of the source, so this can read dataset construction instead of a real signal; position_gold_correlation reports that, per dataset.",
+      "source_datasets": [
+        "hotpotqa",
+        "musique",
+        "rgb"
+      ],
+      "constant_on": {},
+      "requires_extras": [],
+      "budget_dependent": false
+    },
+    {
+      "name": "dense_score",
+      "inventory_id": 7,
+      "tier": "extended",
+      "justification": "Bi-encoder similarity between question and candidate, min-max scaled within the pool by the same scaler BM25 uses. It is a DIFFERENT CHANNEL, not a better BM25: it recovers paraphrase that shares no rare term and it rewards topical similarity that BM25 ignores, so where the two disagree is information a single merged relevance input would destroy. Requires extras['dense_score']; there is no fallback on purpose, because a silent fallback would make a 7-feature run secretly a 6-feature run and the dimensionality axis depends on a run having the features it claims.",
+      "source_datasets": [
+        "hotpotqa",
+        "musique",
+        "rgb"
+      ],
+      "constant_on": {},
+      "requires_extras": [
+        "dense_score"
+      ],
+      "budget_dependent": false
+    },
+    {
+      "name": "question_coverage",
+      "inventory_id": 8,
+      "tier": "extended",
+      "justification": "Fraction of the question's discriminative terms present in the candidate. Not a second relevance: BM25 is min-max scaled within the pool and therefore purely RELATIVE, so in a pool where nothing answers the question the least useless candidate still scores 1.0. Coverage is ABSOLUTE and stays near zero for everybody there, which makes it the only cheap input able to support a rule of the form 'spend no budget when nothing covers the question'. Function words are removed by a document-frequency cut computed from the pool itself, with the threshold as a declared parameter, so no external stopword lexicon enters.",
+      "source_datasets": [
+        "hotpotqa",
+        "musique",
+        "rgb"
+      ],
+      "constant_on": {},
+      "requires_extras": [],
+      "budget_dependent": false
+    },
+    {
+      "name": "connectivity",
+      "inventory_id": 9,
+      "tier": "extended",
+      "justification": "Normalised degree of the candidate in the pool's term co-occurrence graph. Multi-hop questions are answered by a CHAIN, and the bridge paragraph often scores poorly against the question alone; its value is that it links two other candidates, which no per-candidate score can see. Distinct from redundancy by shape, not by wording: redundancy is a MAX over pairs and is driven by the single most similar candidate, while this is a COUNT over pairs and is driven by how many it touches, so a duplicated pair in an unrelated pool saturates one and barely moves the other. Declared risk: both are lexical overlap and may correlate on real pools; item 6 must report that correlation and drop this feature if it turns out to be redundancy relabelled.",
+      "source_datasets": [
+        "hotpotqa",
+        "musique",
+        "rgb"
+      ],
+      "constant_on": {},
+      "requires_extras": [],
+      "budget_dependent": false
+    },
+    {
+      "name": "answer_type_match",
+      "inventory_id": 10,
+      "tier": "extended",
+      "justification": "Capped density of surface evidence matching the answer type the QUESTION asks for - a year for 'when', a capitalised name for 'who'. It is what a human does before reading, it costs one regex pass, and the expected type is inferred from the question alone: the gold answer string is never read, and PoolContext structurally has no answer field, so there is nothing to leak. Declared failure mode, stated before measuring: comparison and yes/no questions match no cue and receive the neutral 0.5 for the whole pool, which is exactly the degeneracy that killed 16 of 20 rules in item 3, so answer_type_census must report the unknown rate per dataset before this feature carries any claim.",
+      "source_datasets": [
+        "hotpotqa",
+        "musique",
+        "rgb"
+      ],
+      "constant_on": {},
+      "requires_extras": [],
+      "budget_dependent": false
+    }
+  ],
+  "sha256": {
+    "musique_feature_cache.csv": "84b1f26d579e8cc5c63578e7c6e8c155314a58d3eca0c01e89681d25a85dd3b2"
+  }
+}

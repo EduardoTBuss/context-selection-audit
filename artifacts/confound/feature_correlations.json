@@ -1,0 +1,82 @@
+{
+  "n_questions": 1000,
+  "n_chunks": 9927,
+  "spearman": {
+    "relevance|redundancy": -0.08337278886020055,
+    "relevance|token_cost": 0.003561827993164237,
+    "relevance|reliability": NaN,
+    "relevance|recency": NaN,
+    "relevance|position": 0.0003883728874511952,
+    "relevance|dense_score": 0.33282423114047466,
+    "relevance|question_coverage": 0.5419919790228167,
+    "relevance|connectivity": -0.007267804013759787,
+    "relevance|answer_type_match": 0.03002550112480939,
+    "redundancy|token_cost": -0.23023843342238906,
+    "redundancy|reliability": NaN,
+    "redundancy|recency": NaN,
+    "redundancy|position": -0.009428689521841786,
+    "redundancy|dense_score": 0.16824965809802225,
+    "redundancy|question_coverage": 0.10062964496962643,
+    "redundancy|connectivity": 0.028489882362146227,
+    "redundancy|answer_type_match": 0.01941709980135992,
+    "token_cost|reliability": NaN,
+    "token_cost|recency": NaN,
+    "token_cost|position": 0.0024524931262650115,
+    "token_cost|dense_score": -0.18676976028744166,
+    "token_cost|question_coverage": 0.23118523638143396,
+    "token_cost|connectivity": 0.10451781105023943,
+    "token_cost|answer_type_match": 0.12811572248636033,
+    "reliability|recency": NaN,
+    "reliability|position": NaN,
+    "reliability|dense_score": NaN,
+    "reliability|question_coverage": NaN,
+    "reliability|connectivity": NaN,
+    "reliability|answer_type_match": NaN,
+    "recency|position": NaN,
+    "recency|dense_score": NaN,
+    "recency|question_coverage": NaN,
+    "recency|connectivity": NaN,
+    "recency|answer_type_match": NaN,
+    "position|dense_score": -0.006863053440649719,
+    "position|question_coverage": -0.0030937400271841046,
+    "position|connectivity": -0.010691030394051927,
+    "position|answer_type_match": -0.012682036365382043,
+    "dense_score|question_coverage": 0.16374519662109221,
+    "dense_score|connectivity": -0.032639955863614845,
+    "dense_score|answer_type_match": 0.0031811082931592948,
+    "question_coverage|connectivity": 0.0839051353705389,
+    "question_coverage|answer_type_match": 0.03354129231048082,
+    "connectivity|answer_type_match": -0.005730302275921384
+  },
+  "constant_columns": [
+    "reliability",
+    "recency"
+  ],
+  "connectivity_threshold_sweep": {
+    "1": {
+      "share_of_pools_with_no_variation": 0.945,
+      "mean": 0.9983378664248996
+    },
+    "2": {
+      "share_of_pools_with_no_variation": 0.769,
+      "mean": 0.9899432524092439
+    },
+    "3": {
+      "share_of_pools_with_no_variation": 0.508,
+      "mean": 0.9714790990100484
+    },
+    "5": {
+      "share_of_pools_with_no_variation": 0.16,
+      "mean": 0.8920639717556669
+    },
+    "8": {
+      "share_of_pools_with_no_variation": 0.021,
+      "mean": 0.6765759888455215
+    }
+  },
+  "position_gold_bias": {
+    "mean": 0.012623683243018604,
+    "n_questions": 993,
+    "reading": "mean position of gold minus mean position of non-gold. Far from 0 means feature 6 partly reads how the dataset was built."
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "dataset": "musique",
+  "repository": "dgslibisey/MuSiQue",
+  "source_split": "validation",
+  "record_split": "dev",
+  "revision_requested": null,
+  "dataset_fingerprint": "838f85f0ba2b6dcd",
+  "source_schema": {
+    "id": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "paragraphs": {
+      "feature": {
+        "idx": {
+          "dtype": "int64",
+          "_type": "Value"
+        },
+        "title": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "paragraph_text": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "is_supporting": {
+          "dtype": "bool",
+          "_type": "Value"
+        }
+      },
+      "_type": "List"
+    },
+    "question": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "question_decomposition": {
+      "feature": {
+        "id": {
+          "dtype": "int64",
+          "_type": "Value"
+        },
+        "question": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "answer": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "paragraph_support_idx": {
+          "dtype": "int64",
+          "_type": "Value"
+        }
+      },
+      "_type": "List"
+    },
+    "answer": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "answer_aliases": {
+      "feature": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "_type": "List"
+    },
+    "answerable": {
+      "dtype": "bool",
+      "_type": "Value"
+    }
+  },
+  "tokenizer": "Qwen/Qwen2.5-0.5B-Instruct",
+  "n_questions": 50,
+  "transfer_policy": "no retuning on MuSiQue",
+  "declared_constants": {
+    "reliability": "constant 0.5 - the source carries no provenance annotation",
+    "recency": "constant 0.5 - the corpus has no temporal axis"
+  },
+  "pool_size": {
+    "min": 20.0,
+    "p25": 20.0,
+    "median": 20.0,
+    "mean": 20.0,
+    "p75": 20.0,
+    "max": 20.0
+  },
+  "gold_paragraphs_per_question": {
+    "min": 2.0,
+    "p25": 2.0,
+    "median": 2.0,
+    "mean": 2.0,
+    "p75": 2.0,
+    "max": 2.0
+  },
+  "tokens_full_pool": {
+    "min": 1355.0,
+    "p25": 1851.75,
+    "median": 2189.0,
+    "mean": 2155.14,
+    "p75": 2454.5,
+    "max": 2932.0
+  },
+  "tokens_oracle_only": {
+    "min": 77.0,
+    "p25": 145.25,
+    "median": 186.0,
+    "mean": 197.6,
+    "p75": 228.75,
+    "max": 460.0
+  },
+  "tokens_per_paragraph": {
+    "min": 29.0,
+    "p25": 63.0,
+    "median": 92.0,
+    "mean": 107.757,
+    "p75": 128.0,
+    "max": 607.0
+  },
+  "budget_binds_fraction": {
+    "256": 1.0,
+    "512": 1.0,
+    "1024": 1.0,
+    "2048": 0.6
+  },
+  "selectors": {
+    "topk_relevance": {
+      "256": {
+        "gold_paragraph_recall_mean": 0.55,
+        "tokens_used_mean": 238.66
+      },
+      "512": {
+        "gold_paragraph_recall_mean": 0.66,
+        "tokens_used_mean": 493.74
+      },
+      "1024": {
+        "gold_paragraph_recall_mean": 0.77,
+        "tokens_used_mean": 1001.84
+      },
+      "2048": {
+        "gold_paragraph_recall_mean": 0.93,
+        "tokens_used_mean": 1909.74
+      }
+    },
+    "fuzzy_20rules": {
+      "256": {
+        "gold_paragraph_recall_mean": 0.52,
+        "tokens_used_mean": 237.78
+      },
+      "512": {
+        "gold_paragraph_recall_mean": 0.67,
+        "tokens_used_mean": 492.98
+      },
+      "1024": {
+        "gold_paragraph_recall_mean": 0.8,
+        "tokens_used_mean": 1002.04
+      },
+      "2048": {
+        "gold_paragraph_recall_mean": 0.94,
+        "tokens_used_mean": 1907.14
+      }
+    }
+  },
+  "metric_warning": "gold paragraph recall is evidence recall, not task accuracy"
+}

@@ -1,0 +1,34 @@
+{
+  "frozen_manifest": "manifest.json",
+  "manifest_sha256": "532bb2ff8a89c253193d68686cda8c67cbc0e907340a745057d3ec21c0b6c4d8",
+  "digest_of_manifest": "84f9f00ee0ea2c7051e736bca9284e3976f0eb67952f666d700a97be7e11e0bd",
+  "source_file": {
+    "path": "C:\\Users\\eduar\\.cache\\huggingface\\hub\\datasets--dgslibisey--MuSiQue\\snapshots\\c8f4f8c9465fb69d31a8eae894c3fd509c4ca321\\musique_ans_v1.0_dev.jsonl",
+    "sha256": "15fa63794d18a94ce12411aca6e2327e65b6e83b0b1490efab3f1962e48abf3b"
+  },
+  "excluded_from": {
+    "path": "artifacts\\musique\\musique_features.csv",
+    "sha256": "da62816befc78d8f4f1a09b48a3c54d7e450d9c311298909c47e7a536806c6b6"
+  },
+  "counts": {
+    "train": 0,
+    "dev": 50,
+    "test": 2367
+  },
+  "excluded_are_the_first_rows_of_the_file": true,
+  "environment_at_start": {
+    "timestamp_utc": "2026-09-23T23:27:56.244680+00:00",
+    "python": "3.11.13 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:03:15) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "packages": {
+      "datasets": "4.5.0",
+      "transformers": "4.57.1",
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "torch": "2.7.1"
+    },
+    "git_commit": "74e755640913a878071f05c928b4d67dac0de231",
+    "git_dirty": true,
+    "captured": "at run start, before any measurement"
+  }
+}

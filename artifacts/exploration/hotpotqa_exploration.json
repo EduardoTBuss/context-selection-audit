@@ -1,0 +1,126 @@
+{
+  "dataset": "hotpotqa",
+  "split": "validation",
+  "tokenizer": "Qwen/Qwen2.5-0.5B-Instruct",
+  "n_questions": 50,
+  "degenerate_signals": {
+    "reliability": "constant 0.5 - the source carries no provenance annotation",
+    "recency": "constant 0.5 - the corpus has no temporal axis"
+  },
+  "pool_size": {
+    "min": 2.0,
+    "p25": 10.0,
+    "median": 10.0,
+    "mean": 9.84,
+    "p75": 10.0,
+    "max": 10.0
+  },
+  "gold_paragraphs_per_question": {
+    "min": 2.0,
+    "p25": 2.0,
+    "median": 2.0,
+    "mean": 2.0,
+    "p75": 2.0,
+    "max": 2.0
+  },
+  "tokens_full_pool": {
+    "min": 353.0,
+    "p25": 1214.75,
+    "median": 1349.5,
+    "mean": 1487.24,
+    "p75": 1683.25,
+    "max": 2953.0
+  },
+  "tokens_oracle_only": {
+    "min": 100.0,
+    "p25": 137.0,
+    "median": 192.0,
+    "mean": 221.18,
+    "p75": 261.75,
+    "max": 633.0
+  },
+  "tokens_per_paragraph": {
+    "min": 20.0,
+    "p25": 90.0,
+    "median": 132.0,
+    "mean": 151.14227642276424,
+    "p75": 174.75,
+    "max": 1514.0
+  },
+  "oracle_share_of_full_context": {
+    "min": 0.06637317981713511,
+    "p25": 0.10772738066485492,
+    "median": 0.13684811910658523,
+    "mean": 0.1644677202911466,
+    "p75": 0.17594480567304252,
+    "max": 1.0
+  },
+  "selectors": {
+    "topk_relevance": {
+      "256": {
+        "gold_recall_mean": 0.65,
+        "perfect_recall_fraction": 0.36,
+        "gold_precision_mean": 0.5966666666666667,
+        "tokens_used_mean": 225.84,
+        "chunks_kept_mean": 2.3
+      },
+      "512": {
+        "gold_recall_mean": 0.78,
+        "perfect_recall_fraction": 0.58,
+        "gold_precision_mean": 0.3856666666666667,
+        "tokens_used_mean": 472.4,
+        "chunks_kept_mean": 4.22
+      },
+      "1024": {
+        "gold_recall_mean": 0.92,
+        "perfect_recall_fraction": 0.84,
+        "gold_precision_mean": 0.2773174603174603,
+        "tokens_used_mean": 967.0,
+        "chunks_kept_mean": 7.16
+      },
+      "2048": {
+        "gold_recall_mean": 0.98,
+        "perfect_recall_fraction": 0.96,
+        "gold_precision_mean": 0.2172222222222222,
+        "tokens_used_mean": 1426.96,
+        "chunks_kept_mean": 9.58
+      }
+    },
+    "fuzzy_20rules": {
+      "256": {
+        "gold_recall_mean": 0.66,
+        "perfect_recall_fraction": 0.38,
+        "gold_precision_mean": 0.5966666666666667,
+        "tokens_used_mean": 225.82,
+        "chunks_kept_mean": 2.34
+      },
+      "512": {
+        "gold_recall_mean": 0.78,
+        "perfect_recall_fraction": 0.58,
+        "gold_precision_mean": 0.38766666666666666,
+        "tokens_used_mean": 473.22,
+        "chunks_kept_mean": 4.22
+      },
+      "1024": {
+        "gold_recall_mean": 0.95,
+        "perfect_recall_fraction": 0.9,
+        "gold_precision_mean": 0.28280952380952384,
+        "tokens_used_mean": 958.26,
+        "chunks_kept_mean": 7.26
+      },
+      "2048": {
+        "gold_recall_mean": 0.98,
+        "perfect_recall_fraction": 0.96,
+        "gold_precision_mean": 0.2177777777777778,
+        "tokens_used_mean": 1430.38,
+        "chunks_kept_mean": 9.56
+      }
+    }
+  },
+  "budget_binds_fraction": {
+    "256": 1.0,
+    "512": 0.98,
+    "1024": 0.9,
+    "2048": 0.1
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "metric": "gold-paragraph recall; not task accuracy",
+  "R1": {
+    "verdict": "not_confirmed",
+    "evidence": {
+      "prediction": "R1",
+      "budget_tokens": "512",
+      "contrast": "reranker_topk - topk_relevance @512",
+      "estimand": "paired_mean_difference_by_question",
+      "estimate": 0.05082678232583356,
+      "margin": 0.1,
+      "alternative": "greater",
+      "p_value_raw": 1.0,
+      "p_value_holm": 1.0,
+      "decision_alpha": 0.05,
+      "verdict": "not_confirmed",
+      "lower_bound": 0.040119273515857964,
+      "upper_bound": "",
+      "bound_confidence": 0.9833333333333333,
+      "bound_method": "bonferroni_basic",
+      "source_artifact": "hypothesis_tests.csv"
+    }
+  },
+  "R2": {
+    "verdict": "not_confirmed",
+    "evidence": {
+      "prediction": "R2",
+      "budget_tokens": "512",
+      "contrast": "oracle_ceiling - reranker_topk @512",
+      "estimand": "paired_mean_difference_by_question",
+      "estimate": 0.1401463811330984,
+      "margin": 0.08,
+      "alternative": "less",
+      "p_value_raw": 1.0,
+      "p_value_holm": 1.0,
+      "decision_alpha": 0.05,
+      "verdict": "not_confirmed",
+      "lower_bound": "",
+      "upper_bound": 0.14814312821902956,
+      "bound_confidence": 0.9833333333333333,
+      "bound_method": "bonferroni_basic",
+      "source_artifact": "hypothesis_tests.csv"
+    }
+  },
+  "R3": {
+    "verdict": "confirmed",
+    "evidence": {
+      "prediction": "R3",
+      "budget_tokens": "256_vs_1024",
+      "contrast": "gain_256 - gain_1024",
+      "estimand": "paired_mean_difference_by_question",
+      "estimate": 0.05001355380862022,
+      "margin": 0.0,
+      "alternative": "greater",
+      "p_value_raw": 9.999000099990002e-05,
+      "p_value_holm": 0.00029997000299970003,
+      "decision_alpha": 0.05,
+      "verdict": "confirmed",
+      "lower_bound": 0.03795066413662239,
+      "upper_bound": "",
+      "bound_confidence": 0.9833333333333333,
+      "bound_method": "bonferroni_basic",
+      "source_artifact": "hypothesis_tests.csv"
+    }
+  },
+  "R4": {
+    "verdict": "refuted",
+    "margin": 0.02,
+    "branch_alpha": 0.025,
+    "evidence": [
+      {
+        "prediction": "R4",
+        "budget_tokens": 256,
+        "contrast": "reranker_plus_supervised - reranker_topk",
+        "estimand": "paired_mean_difference_by_question",
+        "estimate": 0.027649769585253458,
+        "margin": 0.02,
+        "alternative": "ternary: less(IUT) / greater(Holm)",
+        "p_value_raw": 0.9711028897110289,
+        "p_value_holm": "",
+        "p_value_refute_raw": 0.028997100289971003,
+        "p_value_refute_holm": 0.028997100289971003,
+        "decision_alpha": 0.025,
+        "verdict": "refuted",
+        "lower_bound": 0.01816210355109786,
+        "upper_bound": 0.035375440498780164,
+        "bound_confidence": "0.975 upper IUT; 0.9916666666666667 lower Bonferroni",
+        "bound_method": "IUT_basic_upper; bonferroni_basic_lower",
+        "source_artifact": "hypothesis_tests.csv"
+      },
+      {
+        "prediction": "R4",
+        "budget_tokens": 512,
+        "contrast": "reranker_plus_supervised - reranker_topk",
+        "estimand": "paired_mean_difference_by_question",
+        "estimate": 0.051097858498238,
+        "margin": 0.02,
+        "alternative": "ternary: less(IUT) / greater(Holm)",
+        "p_value_raw": 1.0,
+        "p_value_holm": "",
+        "p_value_refute_raw": 9.999000099990002e-05,
+        "p_value_refute_holm": 0.00029997000299970003,
+        "decision_alpha": 0.025,
+        "verdict": "refuted",
+        "lower_bound": 0.041745730550284625,
+        "upper_bound": 0.05855245323936026,
+        "bound_confidence": "0.975 upper IUT; 0.9916666666666667 lower Bonferroni",
+        "bound_method": "IUT_basic_upper; bonferroni_basic_lower",
+        "source_artifact": "hypothesis_tests.csv"
+      },
+      {
+        "prediction": "R4",
+        "budget_tokens": 1024,
+        "contrast": "reranker_plus_supervised - reranker_topk",
+        "estimand": "paired_mean_difference_by_question",
+        "estimate": 0.0296828408782868,
+        "margin": 0.02,
+        "alternative": "ternary: less(IUT) / greater(Holm)",
+        "p_value_raw": 1.0,
+        "p_value_holm": "",
+        "p_value_refute_raw": 9.999000099990002e-05,
+        "p_value_refute_holm": 0.00029997000299970003,
+        "decision_alpha": 0.025,
+        "verdict": "refuted",
+        "lower_bound": 0.02358362699918677,
+        "upper_bound": 0.03469775006776904,
+        "bound_confidence": "0.975 upper IUT; 0.9916666666666667 lower Bonferroni",
+        "bound_method": "IUT_basic_upper; bonferroni_basic_lower",
+        "source_artifact": "hypothesis_tests.csv"
+      }
+    ]
+  },
+  "R5": {
+    "verdict": "confirmed",
+    "rule": "refuted only if every frozen-test pointwise gap is exactly zero",
+    "evidence": {
+      "prediction": "R5",
+      "budget_tokens": 512,
+      "contrast": "oracle_ceiling - reranker_topk",
+      "estimand": "frozen-test exact saturation",
+      "estimate": 0.1401463811330984,
+      "margin": 0.0,
+      "alternative": "deterministic pointwise equality",
+      "p_value_raw": "",
+      "p_value_holm": "",
+      "decision_alpha": "",
+      "verdict": "confirmed",
+      "lower_bound": "",
+      "upper_bound": "",
+      "bound_confidence": "",
+      "bound_method": "none; zero boundary is degenerate",
+      "positive_gap_questions": 1004,
+      "positive_gap_proportion": 0.27216047709406344,
+      "sign_p_value_descriptive": 1.0,
+      "source_artifact": "hypothesis_tests.csv"
+    },
+    "population_inference": false
+  },
+  "descriptive": {
+    "mean_recall_by_group": {
+      "topk_relevance@256": 0.6408240715641095,
+      "topk_relevance@512": 0.8076714556790459,
+      "topk_relevance@1024": 0.9358904852263487,
+      "topk_relevance@2048": 0.9985090810517756,
+      "reranker_topk@256": 0.7058823529411765,
+      "reranker_topk@512": 0.8584982380048793,
+      "reranker_topk@1024": 0.9509352127947953,
+      "reranker_topk@2048": 0.9989156953103823,
+      "oracle_ceiling@256": 0.8599891569531039,
+      "oracle_ceiling@512": 0.9986446191379778,
+      "oracle_ceiling@1024": 1.0,
+      "oracle_ceiling@2048": 1.0,
+      "reranker_plus_supervised@256": 0.73353212252643,
+      "reranker_plus_supervised@512": 0.9095960965031173,
+      "reranker_plus_supervised@1024": 0.9806180536730822,
+      "reranker_plus_supervised@2048": 0.9998644619137977
+    },
+    "R1_range_diagnostic": {
+      "descriptive_only": true,
+      "is_a_decision_rule": false,
+      "note": "S2: a faixa 0,92-0,97 e diagnostico descritivo pre-registrado; o veredito de R1 vem exclusivamente do p-valor Holm.",
+      "mean_reranker_topk_at_512": 0.8584982380048793,
+      "expected_range": [
+        0.92,
+        0.97
+      ],
+      "within_expected_range": false
+    }
+  },
+  "bootstrap": {
+    "replicates": 10000,
+    "seed": 20260922,
+    "shared_index_matrix": true
+  }
+}

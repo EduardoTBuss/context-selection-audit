@@ -1,0 +1,33 @@
+{
+  "frozen_manifest": "hotpotqa_splits.json",
+  "manifest_sha256": "51fe8d039f0dc919eb1a7cd12af449231fb94abe254f274b8ac65f2700fa0721",
+  "digest_of_assignments": "b7a90bc5f3db2841400725478dd6a85d90192f35a4feb64203d2fddf0eb7213d",
+  "source": {
+    "repository": "hotpotqa/hotpot_qa",
+    "configuration": "distractor",
+    "split": "validation",
+    "revision": "1908d6afbbead072334abe2965f91bd2709910ab"
+  },
+  "n_questions": 7405,
+  "counts": {
+    "train": 1488,
+    "dev": 2228,
+    "test": 3689
+  },
+  "limit_applied": null,
+  "supervision_note": "Labels consumed by any calibrator must come from 'train' only, and they count against the supervision budget of section 44.3.",
+  "environment": {
+    "timestamp_utc": "2026-09-19T20:32:42.512067+00:00",
+    "python": "3.11.13 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:03:15) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "packages": {
+      "datasets": "4.5.0",
+      "transformers": "4.57.1",
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "torch": "2.7.1"
+    },
+    "git_commit": "fe4fb54d135624d3499aec1fea76c6715c19637f",
+    "git_dirty": true
+  }
+}

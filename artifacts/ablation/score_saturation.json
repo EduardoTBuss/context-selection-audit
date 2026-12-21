@@ -1,0 +1,54 @@
+{
+  "256": {
+    "n_questions": 1000,
+    "high_relevance_threshold": 0.75,
+    "mean_high_relevance_chunks_per_pool": 1.479,
+    "questions_with_2plus_high_relevance": 362,
+    "score_span_within_high_relevance_mean": 0.0,
+    "score_span_within_high_relevance_max": 0.0,
+    "score_span_whole_pool_mean": 0.57,
+    "questions_with_exact_tie_at_top": 362,
+    "fraction_with_exact_tie_at_top": 0.362,
+    "tie_tolerance": 1e-09,
+    "note": "first admission step, redundancy=0 for every candidate by construction"
+  },
+  "512": {
+    "n_questions": 1000,
+    "high_relevance_threshold": 0.75,
+    "mean_high_relevance_chunks_per_pool": 1.479,
+    "questions_with_2plus_high_relevance": 362,
+    "score_span_within_high_relevance_mean": 0.0,
+    "score_span_within_high_relevance_max": 0.0,
+    "score_span_whole_pool_mean": 0.57,
+    "questions_with_exact_tie_at_top": 362,
+    "fraction_with_exact_tie_at_top": 0.362,
+    "tie_tolerance": 1e-09,
+    "note": "first admission step, redundancy=0 for every candidate by construction"
+  },
+  "1024": {
+    "n_questions": 1000,
+    "high_relevance_threshold": 0.75,
+    "mean_high_relevance_chunks_per_pool": 1.479,
+    "questions_with_2plus_high_relevance": 362,
+    "score_span_within_high_relevance_mean": 0.0,
+    "score_span_within_high_relevance_max": 0.0,
+    "score_span_whole_pool_mean": 0.57,
+    "questions_with_exact_tie_at_top": 362,
+    "fraction_with_exact_tie_at_top": 0.362,
+    "tie_tolerance": 1e-09,
+    "note": "first admission step, redundancy=0 for every candidate by construction"
+  },
+  "2048": {
+    "n_questions": 1000,
+    "high_relevance_threshold": 0.75,
+    "mean_high_relevance_chunks_per_pool": 1.479,
+    "questions_with_2plus_high_relevance": 362,
+    "score_span_within_high_relevance_mean": 0.0,
+    "score_span_within_high_relevance_max": 0.0,
+    "score_span_whole_pool_mean": 0.57,
+    "questions_with_exact_tie_at_top": 362,
+    "fraction_with_exact_tie_at_top": 0.362,
+    "tie_tolerance": 1e-09,
+    "note": "first admission step, redundancy=0 for every candidate by construction"
+  }
+}
