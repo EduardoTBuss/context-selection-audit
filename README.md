@@ -1,5 +1,8 @@
 # Context selection audit
 
+[![ci](https://github.com/EduardoTBuss/context-selection-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/EduardoTBuss/context-selection-audit/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Code, preregistrations and per-question results for
 
 > **Where Is Evidence Lost Under a Token Budget? A Preregistered Audit of Context Selection for Retrieval-Augmented Generation**
@@ -21,7 +24,23 @@ The trained selectors were fitted on HotpotQA only and applied to MuSiQue unchan
 
 The metric is paragraph recall. No LLM reader is run, so these are not answer-quality results.
 
+## Main findings
+
+- **At 512 tokens, most of the lost evidence is lost by the selector, not by the budget.** On
+  MuSiQue the budget rules out only 0.058 of the recall (oracle ceiling 0.942), but BM25 top-k
+  leaves out a further 0.446.
+- **Ten labelled questions are enough to beat top-k.** A logistic selector trained on them gains
+  on BM25 in both datasets. A frozen reranker closes only part of the gap, and reranker + gradient
+  boosting closes more; none reaches the ceiling.
+- **A hand-written fuzzy controller adds nothing.** Of its 20 rules, 16 can never fire because two
+  inputs are constant, and on HotpotQA it trails top-k slightly at 256 to 1024 tokens.
+
 ![Lost recall split into allocation and selection loss](figures/fig0_loss_decomposition.png)
+
+*Each bar is the recall of the selector; yellow is what it left out although it would fit
+(selection loss); grey is what no selector could fit (allocation loss).*
+
+![Recall against context budget for every selector](figures/fig1_recall_vs_budget.png)
 
 ## Check the paper
 
