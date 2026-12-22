@@ -6,7 +6,7 @@
 Code, preregistrations and per-question results for
 
 > **Where Is Evidence Lost Under a Token Budget? A Preregistered Audit of Context Selection for Retrieval-Augmented Generation**
-> Eduardo Timm Buss, Diogo Pereira Ribeiro, Marcelo Da Silva Dias, Juliano Strelow Buss, Helida Salles Santos, Renata Hax Sander Reiser. ICAART 2027 (to appear).
+> Eduardo Timm Buss, Diogo Pereira Ribeiro, Marcelo Da Silva Dias, Juliano Strelow Buss, Helida Salles Santos, Renata Hax Sander Reiser.
 
 When a retrieval-augmented system must fit its context into a token budget, some of the
 evidence is lost. The paper splits that loss in two: what the **budget** makes impossible
@@ -85,7 +85,7 @@ Item 7 was preregistered and never run. It is included so that the record is com
   run. It closes the interval, refutation and stability procedures before any effect was computed.
 - The dates come from the private development repository, which is not published. They are
   **internal timestamps**: no third party registered them.
-- The Item 6 analysis was completed after peer review, under the frozen plan. Choices made after
+- The Item 6 analysis was completed after the other items, under the frozen plan. Choices made after
   registration are listed in [`artifacts/confound/analysis/REPORT.md`](artifacts/confound/analysis/REPORT.md),
   and the interrupted run is documented in
   [`artifacts/confound/PROVENANCE_MIXED.md`](artifacts/confound/PROVENANCE_MIXED.md).
